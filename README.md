@@ -28,6 +28,27 @@ https://github.com/usr-terminal-lab/mini-games/releases/download/V1.0.4/mini-gam
 Install it on an Android phone and tap the icon — the same 13 games run offline inside the app. No Python, no browser, no internet.
 Allow "install from unknown sources" when the phone asks; the APK is self-signed.
 
+## Linux (Debian / Ubuntu) — .deb package
+
+https://github.com/usr-terminal-lab/mini-games/releases/download/V1.0.4/minigames_1.0.4_all.deb
+
+```
+sudo dpkg -i minigames_1.0.4_all.deb
+minigames          # or launch "Mini Games" from your app menu
+```
+
+The package installs the HTML to `/usr/share/minigames/`, a `minigames` launcher in `/usr/bin`, a desktop entry and hicolor icons. The launcher opens the games in an app-style window (Chrome/Chromium `--app`, Firefox fallback, `xdg-open` last). Architecture-independent, works offline.
+
+## Linux apt repository (flat, unsigned)
+
+```
+sudo sh -c 'echo "deb [trusted=yes] https://usr-terminal-lab.github.io/mini-games/ ./" > /etc/apt/sources.list.d/minigames.list'
+sudo apt update
+sudo apt install minigames
+```
+
+This is a self-hosted flat repository on GitHub Pages (`Packages` + `minigames_1.0.4_all.deb` in the repo root), so upgrades work with a normal `apt upgrade`. It is not part of the official Ubuntu archive and is not GPG-signed — hence `trusted=yes`.
+
 ## Games
 
 Guess the Number · Spin Wheel · Rock Paper Scissors · Sliding Puzzle · Whack-a-Mole · Balloon Pop · Breakout · Tic-Tac-Toe · Catch Fruit · Reaction Test · Dodge Asteroids · Pong Duel · Mini Piano
