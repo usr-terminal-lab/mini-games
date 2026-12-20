@@ -2,6 +2,12 @@
 
 A single-file collection of 13 lightweight browser mini games — mobile-friendly, dependency-free.
 
+## Screenshots
+
+![Guess the Number with a custom -50 to 50 range](screenshot-guess-range.png)
+
+![Rock Paper Scissors round](screenshot-rps.png)
+
 ## Play online
 
 https://usr-terminal-lab.github.io/mini-games/
