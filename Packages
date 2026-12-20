@@ -1,16 +1,17 @@
 Package: minigames
-Version: 1.0.4
+Version: 1.0.5-1
 Architecture: all
 Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
-Installed-Size: 264
+Installed-Size: 203
+Depends: debconf (>= 0.5) | debconf-2.0
 Recommends: chromium | firefox | google-chrome-stable
-Section: games
+Section: web
 Priority: optional
 Homepage: https://github.com/usr-terminal-lab/mini-games
-Filename: ./minigames_1.0.4_all.deb
-Size: 79046
-MD5sum: 3b0bbee8d2e34de1ef33f3c1b343db5c
-SHA256: 7e4bb54a2a74fc8129a25e2ddbde4a5536ec294c7a896a2039b0ac91e327be41
+Filename: ./minigames_1.0.5-1_all.deb
+Size: 80482
+MD5sum: 7be8f922d018dd5f886e5d0bcddac843
+SHA256: c6655907987e906145df2864b7d4ad4ce89962990a8c841847b753e5fff1b867
 Description: Mini Games - 13 offline browser mini games
  A single-file collection of 13 lightweight browser mini games,
  bilingual English/Chinese, playable fully offline.

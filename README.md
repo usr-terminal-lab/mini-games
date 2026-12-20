@@ -18,22 +18,22 @@ https://usr-terminal-lab.github.io/mini-games/
 
 https://github.com/usr-terminal-lab/mini-games/releases/latest
 
-Save `mini-games-v1.0.4.html` and open it in any browser — no server, no install, works offline.
+Save `mini-games-v1.0.5.html` and open it in any browser — no server, no install, works offline.
 (GitHub Pages unavailable? Use this download instead.)
 
 ## Android APK (no Python needed)
 
-https://github.com/usr-terminal-lab/mini-games/releases/download/V1.0.4/mini-games-v1.0.4.apk
+https://github.com/usr-terminal-lab/mini-games/releases/download/V1.0.5/mini-games-v1.0.5.apk
 
 Install it on an Android phone and tap the icon — the same 13 games run offline inside the app. No Python, no browser, no internet.
 Allow "install from unknown sources" when the phone asks; the APK is self-signed.
 
 ## Linux (Debian / Ubuntu) — .deb package
 
-https://github.com/usr-terminal-lab/mini-games/releases/download/V1.0.4/minigames_1.0.4_all.deb
+https://github.com/usr-terminal-lab/mini-games/releases/download/V1.0.5/minigames_1.0.5-1_all.deb
 
 ```
-sudo dpkg -i minigames_1.0.4_all.deb
+sudo dpkg -i minigames_1.0.5-1_all.deb
 minigames          # or launch "Mini Games" from your app menu
 ```
 
@@ -47,7 +47,7 @@ sudo apt update
 sudo apt install minigames
 ```
 
-This is a self-hosted flat repository on GitHub Pages (`Packages` + `minigames_1.0.4_all.deb` in the repo root), so upgrades work with a normal `apt upgrade`. It is not part of the official Ubuntu archive and is not GPG-signed — hence `trusted=yes`.
+This is a self-hosted flat repository on GitHub Pages (`Packages` + `minigames_1.0.5-1_all.deb` in the repo root), so upgrades work with a normal `apt upgrade`. It is not part of the official Ubuntu archive and is not GPG-signed — hence `trusted=yes`.
 
 ## Debian / Ubuntu source package (3.0 quilt)
 
