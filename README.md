@@ -49,6 +49,35 @@ sudo apt install minigames
 
 This is a self-hosted flat repository on GitHub Pages (`Packages` + `minigames_1.0.4_all.deb` in the repo root), so upgrades work with a normal `apt upgrade`. It is not part of the official Ubuntu archive and is not GPG-signed — hence `trusted=yes`.
 
+## Debian / Ubuntu source package (3.0 quilt)
+
+The release also ships a policy-compliant source package. Grab these three files into one directory:
+
+```
+minigames_1.0.4-1.dsc
+minigames_1.0.4.orig.tar.gz
+minigames_1.0.4-1.debian.tar.xz
+```
+
+Then:
+
+```
+sudo apt install dpkg-dev debhelper
+dpkg-source -x minigames_1.0.4-1.dsc
+cd minigames-1.0.4
+dpkg-buildpackage -us -uc -b        # build the binary .deb
+lintian ../minigames_1.0.4-1_amd64.changes
+```
+
+Uploading to a Launchpad PPA (needs your signed GPG key registered on Launchpad and `dput`):
+
+```
+sudo apt install dput
+dput ppa:<your-launchpad-id>/minigames minigames_1.0.4-1_amd64.changes
+```
+
+Packaging highlights: `debian/` with debhelper-compat 13, `Section: web`, DEP-5 `debian/copyright`, hicolor icons installed by `dh_install`, man page `minigames(1)`, `Rules-Requires-Root: no`, and a lintian override for the single-file HTML upstream. Built on jammy; `lintian` reports 0 errors.
+
 ## Games
 
 Guess the Number · Spin Wheel · Rock Paper Scissors · Sliding Puzzle · Whack-a-Mole · Balloon Pop · Breakout · Tic-Tac-Toe · Catch Fruit · Reaction Test · Dodge Asteroids · Pong Duel · Mini Piano
