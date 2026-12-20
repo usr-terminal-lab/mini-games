@@ -66,14 +66,14 @@ sudo apt install dpkg-dev debhelper
 dpkg-source -x minigames_1.0.8-1.dsc
 cd minigames-1.0.8
 dpkg-buildpackage -us -uc -b        # build the binary .deb
-lintian ../minigames_1.0.8-1_source.changes
+lintian ../minigames_1.0.8-1_amd64.changes
 ```
 
 Uploading to a Launchpad PPA (needs your signed GPG key registered on Launchpad and `dput`):
 
 ```
 sudo apt install dput
-dput ppa:<your-launchpad-id>/minigames minigames_1.0.8-1_source.changes
+dput ppa:<your-launchpad-id>/minigames minigames_1.0.8-1_amd64.changes
 ```
 
 Packaging highlights: `debian/` with debhelper-compat 13, `Section: web`, DEP-5 `debian/copyright`, hicolor icons installed by `dh_install`, man page `minigames(1)`, `Rules-Requires-Root: no`, and a lintian override for the single-file HTML upstream. Built on jammy; `lintian` reports 0 errors.
