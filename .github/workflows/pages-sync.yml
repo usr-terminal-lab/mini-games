@@ -1,0 +1,80 @@
+name: Sync Pages from release
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages-sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pick latest release
+        id: rel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "tag=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName)" >> "$GITHUB_OUTPUT"
+      - name: Download html and deb
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p _rel
+          gh release download "${{ steps.rel.outputs.tag }}" --repo "$GITHUB_REPOSITORY" --dir _rel --clobber --pattern '*.html' --pattern '*.deb'
+      - name: Refresh root files
+        run: |
+          set -euo pipefail
+          tag='${{ steps.rel.outputs.tag }}'
+          ver="${tag#[vV]}"
+          html=$(ls _rel/*.html | head -n1)
+          deb=$(ls _rel/*.deb | head -n1)
+          cp -f "$html" "mini-games-v${ver}.html"
+          cp -f "$deb" .
+          for f in mini-games-v*.html; do
+            [ "$f" = "mini-games-v${ver}.html" ] || rm -f "$f"
+          done
+          for f in minigames_*.deb; do
+            [ "$f" = "$(basename "$deb")" ] || rm -f "$f"
+          done
+          printf '%s\n' \
+            '<!DOCTYPE html>' \
+            '<html lang="en">' \
+            '<head>' \
+            '<meta charset="utf-8">' \
+            '<meta name="viewport" content="width=device-width,initial-scale=1">' \
+            '<title>Mini Games</title>' \
+            "<meta http-equiv=\"refresh\" content=\"0; url=mini-games-v${ver}.html\">" \
+            '<style>body{margin:0;height:100vh;display:flex;align-items:center;justify-content:center;background:#0e1620;color:#e8f1f8;font:16px/1.6 -apple-system,"PingFang SC",sans-serif}a{color:#7ee787}</style>' \
+            '</head>' \
+            '<body>' \
+            "<p>Opening Mini Games ${ver}... if nothing happens, click <a href=\"mini-games-v${ver}.html\">here</a>.</p>" \
+            '</body>' \
+            '</html>' > index.html
+          {
+            dpkg-deb -f "$deb" Package Version Architecture Maintainer Installed-Size Depends Recommends Section Priority Homepage
+            echo "Filename: ./$(basename "$deb")"
+            echo "Size: $(stat -c%s "$deb")"
+            echo "MD5sum: $(md5sum "$deb" | cut -d' ' -f1)"
+            echo "SHA256: $(sha256sum "$deb" | cut -d' ' -f1)"
+            dpkg-deb -f "$deb" Description
+          } > Packages
+          rm -rf _rel
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to update."
+          else
+            git commit -m "Pages: sync to ${{ steps.rel.outputs.tag }}"
+            git push
+          fi
