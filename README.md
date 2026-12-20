@@ -18,22 +18,22 @@ https://usr-terminal-lab.github.io/mini-games/
 
 https://github.com/usr-terminal-lab/mini-games/releases/latest
 
-Save `mini-games-v1.0.5.html` and open it in any browser — no server, no install, works offline.
+Save `mini-games-v1.0.6.html` and open it in any browser — no server, no install, works offline.
 (GitHub Pages unavailable? Use this download instead.)
 
 ## Android APK (no Python needed)
 
-https://github.com/usr-terminal-lab/mini-games/releases/download/V1.0.5/mini-games-v1.0.5.apk
+https://github.com/usr-terminal-lab/mini-games/releases/download/V1.0.6/mini-games-v1.0.6.apk
 
 Install it on an Android phone and tap the icon — the same 13 games run offline inside the app. No Python, no browser, no internet.
 Allow "install from unknown sources" when the phone asks; the APK is self-signed.
 
 ## Linux (Debian / Ubuntu) — .deb package
 
-https://github.com/usr-terminal-lab/mini-games/releases/download/V1.0.5/minigames_1.0.5-1_all.deb
+https://github.com/usr-terminal-lab/mini-games/releases/download/V1.0.6/minigames_1.0.6-1_all.deb
 
 ```
-sudo dpkg -i minigames_1.0.5-1_all.deb
+sudo dpkg -i minigames_1.0.6-1_all.deb
 minigames          # or launch "Mini Games" from your app menu
 ```
 
@@ -47,36 +47,40 @@ sudo apt update
 sudo apt install minigames
 ```
 
-This is a self-hosted flat repository on GitHub Pages (`Packages` + `minigames_1.0.5-1_all.deb` in the repo root), so upgrades work with a normal `apt upgrade`. It is not part of the official Ubuntu archive and is not GPG-signed — hence `trusted=yes`.
+This is a self-hosted flat repository on GitHub Pages (`Packages` + `minigames_1.0.6-1_all.deb` in the repo root), so upgrades work with a normal `apt upgrade`. It is not part of the official Ubuntu archive and is not GPG-signed — hence `trusted=yes`.
 
 ## Debian / Ubuntu source package (3.0 quilt)
 
 The release also ships a policy-compliant source package. Grab these three files into one directory:
 
 ```
-minigames_1.0.4-1.dsc
-minigames_1.0.4.orig.tar.gz
-minigames_1.0.4-1.debian.tar.xz
+minigames_1.0.6-1.dsc
+minigames_1.0.6.orig.tar.gz
+minigames_1.0.6-1.debian.tar.xz
 ```
 
 Then:
 
 ```
 sudo apt install dpkg-dev debhelper
-dpkg-source -x minigames_1.0.4-1.dsc
-cd minigames-1.0.4
+dpkg-source -x minigames_1.0.6-1.dsc
+cd minigames-1.0.6
 dpkg-buildpackage -us -uc -b        # build the binary .deb
-lintian ../minigames_1.0.4-1_amd64.changes
+lintian ../minigames_1.0.6-1_amd64.changes
 ```
 
 Uploading to a Launchpad PPA (needs your signed GPG key registered on Launchpad and `dput`):
 
 ```
 sudo apt install dput
-dput ppa:<your-launchpad-id>/minigames minigames_1.0.4-1_amd64.changes
+dput ppa:<your-launchpad-id>/minigames minigames_1.0.6-1_amd64.changes
 ```
 
 Packaging highlights: `debian/` with debhelper-compat 13, `Section: web`, DEP-5 `debian/copyright`, hicolor icons installed by `dh_install`, man page `minigames(1)`, `Rules-Requires-Root: no`, and a lintian override for the single-file HTML upstream. Built on jammy; `lintian` reports 0 errors.
+
+## How to play (new in 1.0.6)
+
+Every game now explains itself: each card on the home screen carries a one-line summary, and the four games that used to have no description (Guess the Number, Rock Paper Scissors, Dice, Sliding Puzzle) show full rules right inside the page, in English and Chinese. The collection page also shows its version (`v1.0.6`) next to the title.
 
 ## Games
 
