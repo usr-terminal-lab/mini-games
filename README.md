@@ -10,7 +10,7 @@ https://usr-terminal-lab.github.io/mini-games/
 
 https://github.com/usr-terminal-lab/mini-games/releases/latest
 
-Save `mini-games-v1.0.2.html` and open it in any browser — no server, no install, works offline.
+Save `mini-games-v1.0.3.html` and open it in any browser — no server, no install, works offline.
 (GitHub Pages unavailable? Use this download instead.)
 
 ## Games
