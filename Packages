@@ -1,5 +1,5 @@
 Package: minigames
-Version: 1.0.8-1
+Version: 1.0.9-1
 Architecture: all
 Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
 Installed-Size: 207
@@ -8,10 +8,10 @@ Recommends: chromium | firefox | google-chrome-stable
 Section: web
 Priority: optional
 Homepage: https://github.com/usr-terminal-lab/mini-games
-Filename: ./minigames_1.0.8-1_all.deb
-Size: 82536
-MD5sum: 4716cfca40065eed1239f47498201837
-SHA256: 792c6c693e379c0c50c0d427e007e53a2ee09949da9224ab0d2c46acbd736feb
+Filename: ./minigames_1.0.9-1_all.deb
+Size: 82678
+MD5sum: cb4169bfe4c4f86213da3ceaa312bd2e
+SHA256: 712c37b4c6dff03b9a305baeddeb51cfabab24d20393572e4c05689ab2990f99
 Description: 13 offline single-file browser mini games
  A single-file collection of 13 lightweight browser mini games
  (Guess the Number, Spin Wheel, Rock Paper Scissors, Sliding Puzzle,
