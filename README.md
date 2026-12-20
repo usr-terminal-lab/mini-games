@@ -4,6 +4,8 @@ A single-file collection of 13 lightweight browser mini games — mobile-friendl
 
 ## Screenshots
 
+Taken in Chrome from the downloaded release file (address bar shows the local `file://` path, not Pages).
+
 ![Guess the Number with a custom -50 to 50 range](screenshot-guess-range.png)
 
 ![Rock Paper Scissors round](screenshot-rps.png)
