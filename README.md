@@ -41,10 +41,10 @@ Add-on patches for the same version (smaller APKs, one feature each) are attache
 
 ## Linux (Debian / Ubuntu)
 
-https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.8/minigames_1.1.8-2_all.deb
+https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.8/minigames_1.1.8-3_all.deb
 
 ```
-sudo dpkg -i minigames_1.1.8-2_all.deb
+sudo dpkg -i minigames_1.1.8-3_all.deb
 minigames          # or launch "Mini Games" from your app menu
 ```
 
@@ -62,11 +62,11 @@ A self-hosted flat repository on GitHub Pages (`Packages` + the `.deb` in the re
 
 ## Debian / Ubuntu source package (3.0 quilt)
 
-Attached to the same release: `minigames_1.1.8-2.dsc`, `minigames_1.1.8.orig.tar.gz`, `minigames_1.1.8-2.debian.tar.xz`.
+Attached to the same release: `minigames_1.1.8-3.dsc`, `minigames_1.1.8.orig.tar.gz`, `minigames_1.1.8-3.debian.tar.xz`.
 
 ```
 sudo apt install dpkg-dev debhelper
-dpkg-source -x minigames_1.1.8-2.dsc
+dpkg-source -x minigames_1.1.8-3.dsc
 cd minigames-1.1.8
 dpkg-buildpackage -us -uc -b
 ```
