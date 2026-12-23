@@ -2,11 +2,11 @@
 
 A single-file collection of **17 lightweight browser mini games** — mobile friendly, no build step, no dependency, works offline from one HTML file.
 
-Version **v1.1.7** · bilingual (English / 中文) · Android APK · Debian package · GitHub Pages
+Version **v1.1.8** · bilingual (English / 中文) · Android APK · Debian package · GitHub Pages
 
 ## Screenshots
 
-All shots are the real page from the v1.1.7 release, opened at phone width.
+All shots are the real page from the v1.1.8 release, opened at phone width.
 
 | Home — 17 games | Chinese Chess vs computer | Go (9×9) vs computer |
 |---|---|---|
@@ -22,14 +22,14 @@ https://usr-terminal-lab.github.io/mini-games/
 
 ## Download the single file (offline)
 
-https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.7/mini-games-main-addon-v1.1.7.html
+https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.8/mini-games-main-addon-v1.1.8.html
 
 Save the file and open it in any browser — no server, no install, works offline.
 (GitHub Pages shows the latest version only; the release link always works as a fallback.)
 
 ## Android APK
 
-https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.7/mini-games-main-addon-v1.1.7.apk
+https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.8/mini-games-main-addon-v1.1.8.apk
 
 Install it on an Android phone and tap the icon — the same games run offline inside the app. No Python, no browser, no internet. minSdk 21, targetSdk 34, self-signed, so allow "install from unknown sources" when the phone asks.
 
@@ -41,10 +41,10 @@ Add-on patches for the same version (smaller APKs, one feature each) are attache
 
 ## Linux (Debian / Ubuntu)
 
-https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.7/minigames_1.1.7-1_all.deb
+https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.8/minigames_1.1.8-1_all.deb
 
 ```
-sudo dpkg -i minigames_1.1.7-1_all.deb
+sudo dpkg -i minigames_1.1.8-1_all.deb
 minigames          # or launch "Mini Games" from your app menu
 ```
 
@@ -62,12 +62,12 @@ A self-hosted flat repository on GitHub Pages (`Packages` + the `.deb` in the re
 
 ## Debian / Ubuntu source package (3.0 quilt)
 
-Attached to the same release: `minigames_1.1.7-1.dsc`, `minigames_1.1.7.orig.tar.gz`, `minigames_1.1.7-1.debian.tar.xz`.
+Attached to the same release: `minigames_1.1.8-1.dsc`, `minigames_1.1.8.orig.tar.gz`, `minigames_1.1.8-1.debian.tar.xz`.
 
 ```
 sudo apt install dpkg-dev debhelper
-dpkg-source -x minigames_1.1.7-1.dsc
-cd minigames-1.1.7
+dpkg-source -x minigames_1.1.8-1.dsc
+cd minigames-1.1.8
 dpkg-buildpackage -us -uc -b
 ```
 
@@ -98,6 +98,13 @@ https://github.com/usr-terminal-lab/mini-games-achievement-triggers
 - A new version number only when there is a real new feature.
 - Bug fixes ship as extra assets on the **existing** release, not as a new version.
 - Old releases and their files stay online forever — no dead links.
+
+## Notes on 1.1.8
+
+- Two-player over the same WiFi, from **Settings → Two-player link (WLAN VS)**. The APK can host (a small WebSocket server inside the app, port 8099); the other phone joins `ws://HOST-IP:8099`. A plain HTML page can only join — browsers cannot listen on a port.
+- Online for now: guess-the-number race, tic-tac-toe, rock-paper-scissors. Every finished round lands in the VS record (games / wins).
+- Fixed: the header badge was stuck on v1.1.5; chess AI captures no longer score for you, and taking your king no longer says you won.
+- Android build is versionCode 33 with INTERNET / ACCESS_WIFI_STATE / NEARBY_WIFI_DEVICES; plain `http`/`ws` on the LAN is allowed for this build.
 
 ## Notes on 1.1.7
 
