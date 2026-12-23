@@ -1,14 +1,20 @@
-# mini-games
+# Mini Games
 
-A single-file collection of 13 lightweight browser mini games — mobile-friendly, dependency-free.
+A single-file collection of **17 lightweight browser mini games** — mobile friendly, no build step, no dependency, works offline from one HTML file.
+
+Version **v1.1.7** · bilingual (English / 中文) · Android APK · Debian package · GitHub Pages
 
 ## Screenshots
 
-Taken in Chrome from the downloaded release file (address bar shows the local `file://` path, not Pages).
+All shots are the real page from the v1.1.7 release, opened at phone width.
 
-![Guess the Number with a custom -50 to 50 range](screenshot-guess-range.png)
+| Home — 17 games | Chinese Chess vs computer | Go (9×9) vs computer |
+|---|---|---|
+| ![Home screen with 17 games](docs/screenshots/01-home.png) | ![Chinese Chess against the computer](docs/screenshots/02-xiangqi.png) | ![Go 9x9 against the computer](docs/screenshots/03-go.png) |
 
-![Rock Paper Scissors round](screenshot-rps.png)
+| Achievements (20) | Settings — kid mode, phone mode, txt backup |
+|---|---|
+| ![Achievement panel](docs/screenshots/04-achievements.png) | ![Settings panel](docs/screenshots/05-settings.png) |
 
 ## Play online
 
@@ -16,24 +22,29 @@ https://usr-terminal-lab.github.io/mini-games/
 
 ## Download the single file (offline)
 
-https://github.com/usr-terminal-lab/mini-games/releases/latest
+https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.7/mini-games-main-addon-v1.1.7.html
 
-Save `mini-games-v1.0.9.html` and open it in any browser — no server, no install, works offline.
-(GitHub Pages unavailable? Use this download instead.)
+Save the file and open it in any browser — no server, no install, works offline.
+(GitHub Pages shows the latest version only; the release link always works as a fallback.)
 
-## Android APK (no Python needed)
+## Android APK
 
-https://github.com/usr-terminal-lab/mini-games/releases/download/v1.0.9/mini-games-v1.0.9.apk
+https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.7/mini-games-main-addon-v1.1.7.apk
 
-Install it on an Android phone and tap the icon — the same 13 games run offline inside the app. No Python, no browser, no internet.
-Allow "install from unknown sources" when the phone asks; the APK is self-signed.
+Install it on an Android phone and tap the icon — the same games run offline inside the app. No Python, no browser, no internet. minSdk 21, targetSdk 34, self-signed, so allow "install from unknown sources" when the phone asks.
 
-## Linux (Debian / Ubuntu) — .deb package
+Add-on patches for the same version (smaller APKs, one feature each) are attached to the same release:
 
-https://github.com/usr-terminal-lab/mini-games/releases/download/v1.0.9/minigames_1.0.9-1_all.deb
+- `mini-games-main-patch.apk` — phone mode (bottom one-hand button bar, bigger controls)
+- `mini-games-main-patch-allgames.apk` / `-allgames2.apk` — "played every game" achievement scanning
+- `mini-games-main-patch-icon.apk` — the current green "mini Games" icon
+
+## Linux (Debian / Ubuntu)
+
+https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.7/minigames_1.1.7-1_all.deb
 
 ```
-sudo dpkg -i minigames_1.0.9-1_all.deb
+sudo dpkg -i minigames_1.1.7-1_all.deb
 minigames          # or launch "Mini Games" from your app menu
 ```
 
@@ -47,51 +58,50 @@ sudo apt update
 sudo apt install minigames
 ```
 
-This is a self-hosted flat repository on GitHub Pages (`Packages` + `minigames_1.0.9-1_all.deb` in the repo root), so upgrades work with a normal `apt upgrade`. It is not part of the official Ubuntu archive and is not GPG-signed — hence `trusted=yes`.
+A self-hosted flat repository on GitHub Pages (`Packages` + the `.deb` in the repo root), so upgrades work with a normal `apt upgrade`. It is not part of the official Ubuntu archive and is not GPG-signed — hence `trusted=yes`.
 
 ## Debian / Ubuntu source package (3.0 quilt)
 
-The release also ships a policy-compliant source package. Grab these three files into one directory:
-
-```
-minigames_1.0.9-1.dsc
-minigames_1.0.9.orig.tar.gz
-minigames_1.0.9-1.debian.tar.xz
-```
-
-Then:
+Attached to the same release: `minigames_1.1.7-1.dsc`, `minigames_1.1.7.orig.tar.gz`, `minigames_1.1.7-1.debian.tar.xz`.
 
 ```
 sudo apt install dpkg-dev debhelper
-dpkg-source -x minigames_1.0.9-1.dsc
-cd minigames-1.0.9
-dpkg-buildpackage -us -uc -b        # build the binary .deb
-lintian ../minigames_1.0.9-1_amd64.changes
+dpkg-source -x minigames_1.1.7-1.dsc
+cd minigames-1.1.7
+dpkg-buildpackage -us -uc -b
 ```
 
-Uploading to a Launchpad PPA (needs your signed GPG key registered on Launchpad and `dput`):
+Packaging: debhelper-compat 13, `Section: web`, DEP-5 copyright, hicolor icons, man page `minigames(1)`, `Rules-Requires-Root: no`.
 
-```
-sudo apt install dput
-dput ppa:<your-launchpad-id>/minigames minigames_1.0.9-1_amd64.changes
-```
+## Games (17)
 
-Packaging highlights: `debian/` with debhelper-compat 13, `Section: web`, DEP-5 `debian/copyright`, hicolor icons installed by `dh_install`, man page `minigames(1)`, `Rules-Requires-Root: no`, and a lintian override for the single-file HTML upstream. Built on jammy; `lintian` reports 0 errors.
+Guess the Number · Spin Wheel · Rock Paper Scissors · Jigsaw Puzzle · Whack-a-Mole · Balloon Pop · Breakout · Tic-Tac-Toe · Catch Fruit · Reaction Test · Dodge Asteroids · Pong Duel · Mini Piano · **Chess** · **Chinese Chess** · **Gomoku** · **Go (9×9)**
 
-## How to play (new in 1.0.6, corrected in 1.0.7)
+The four board games (Chess, Chinese Chess, Gomoku, Go) all play against a built-in computer opponent.
 
-Every game now explains itself: each card on the home screen carries a one-line summary, and the four games that used to have no description (Guess the Number, Rock Paper Scissors, Dice, Sliding Puzzle) show full rules right inside the page, in English and Chinese. The collection page also shows its version (`v1.0.8`) next to the title.
+## What's in the shell
 
-The 1.0.7 fix: the sliding puzzle is a 3×3 board of eight colour tiles, not "1 to 15", its move counter sits above the board, and the timed spinner page got a how-to-play line of its own.
+- **Achievements** — 20 of them, with points and levels; unlocked state survives reloads.
+- **Tasks and daily challenges** — daily refresh, best-score tracking.
+- **Stats** — games played, best score per game, local leaderboard.
+- **Themes** — several colour schemes, full-screen toggle, mute toggle, keyboard shortcuts.
+- **Kid mode** — PIN protected (default `1234`), 30-minute daily reminder, hides clear-cache/import entries.
+- **Phone mode** — bottom one-hand button bar with bigger controls.
+- **Backup** — export/import to `txt`, native save into the phone's Download folder inside the APK.
+- Bilingual UI, English by default, one tap to 中文.
 
-The 1.0.8 fix: three English pages — Whack-a-Mole, Balloon Pop and Reaction Test — never started, because an unescaped apostrophe (`Time's up`, `don't jump`) cut a single-quoted string short and the whole inline script failed with `SyntaxError: missing ) after argument list`, so the Start button had no listener. All three now escape the apostrophe, all 26 game scripts pass `node --check`, and the English pages were re-tested. The Chinese pages were never affected.
+Achievement unlock conditions are documented in a separate, frozen repo:
+https://github.com/usr-terminal-lab/mini-games-achievement-triggers
 
-The 1.0.9 fix: the English Balloon Pop page printed its result with the Chinese unit — `Nice! 120 分` / `Time's up! 90 分`. Both branches now read `points`, so the English UI stays English; nothing else changed.
+## Version policy
 
-## Games
+- A new version number only when there is a real new feature.
+- Bug fixes ship as extra assets on the **existing** release, not as a new version.
+- Old releases and their files stay online forever — no dead links.
 
-Guess the Number · Spin Wheel · Rock Paper Scissors · Sliding Puzzle · Whack-a-Mole · Balloon Pop · Breakout · Tic-Tac-Toe · Catch Fruit · Reaction Test · Dodge Asteroids · Pong Duel · Mini Piano
+## Notes on 1.1.7
 
-Bilingual UI (English / 中文), default language is English.
+- Phone mode is a one-hand bottom bar. Running a full Ubuntu container (proot) inside the WebView APK is not possible, so the "phone mode" is UI-level, not a container.
+- Chinese Chess / Chess: a captured piece now only scores for the side that captured it; when the computer takes your king you lose, as expected.
 
 License: GPL-3.0
