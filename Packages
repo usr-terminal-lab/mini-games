@@ -1,24 +1,15 @@
 Package: minigames
-Version: 1.0.9-1
+Version: 1.1.8-3
 Architecture: all
 Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
-Installed-Size: 207
+Installed-Size: 339
 Depends: sensible-utils | xdg-utils
 Recommends: chromium | firefox | google-chrome-stable
 Section: web
 Priority: optional
 Homepage: https://github.com/usr-terminal-lab/mini-games
-Filename: ./minigames_1.0.9-1_all.deb
-Size: 82678
-MD5sum: cb4169bfe4c4f86213da3ceaa312bd2e
-SHA256: 712c37b4c6dff03b9a305baeddeb51cfabab24d20393572e4c05689ab2990f99
-13 offline single-file browser mini games
- A single-file collection of 13 lightweight browser mini games
- (Guess the Number, Spin Wheel, Rock Paper Scissors, Sliding Puzzle,
- Whack-a-Mole, Balloon Pop, Breakout, Tic-Tac-Toe, Catch Fruit,
- Reaction Test, Dodge Asteroids, Pong Duel and Mini Piano), with a
- bilingual English/Chinese interface.
- .
- The games are stored as one dependency-free HTML file. A small launcher
- opens it in an app-style browser window (Chromium/Chrome --app), falling
- back to Firefox or xdg-open. No network access is required.
+Filename: ./minigames_1.1.8-3_all.deb
+Size: 114840
+MD5sum: 759e19438c5c56faf9f63aee4bfd286b
+SHA256: a1cdd0a8d9142b77eff24c599cef002cbe6e3dd82e65871960d11c90fb72f58d
+17 offline mini games; 1.1.8 adds a two-player WLAN VS panel (guess / tic-tac-toe / rock-paper-scissors)
