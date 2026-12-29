@@ -2,14 +2,14 @@ Package: minigames-auto
 Version: 1.0.5-1
 Architecture: all
 Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
-Installed-Size: 392
+Installed-Size: 396
 Depends: sensible-utils | xdg-utils
 Recommends: google-chrome-stable
 Section: web
 Priority: optional
 Homepage: https://github.com/usr-terminal-lab/mini-games-auto
-Filename: ./minigames-auto_1.0.5-1_all.deb
-Size: 104820
-MD5sum: 9fb803f81d62ff7ea8d977b94b38f0a8
-SHA256: 346a0ea898baac48bfd6541bd08aa9e711ff98c11e2c1441b82478139249957a
-13 offline mini games on the autopilot line, plus 35 major and 85 minor shell features
+Filename: ./minigames-auto-patch.deb
+Size: 105580
+MD5sum: 5d128edd97fbd23b1592f2a327d087ae
+SHA256: 65a1e8b437c87f50a0e221656d1505e1b977721e6eb711fe1e38eb186870d03e
+Patch 1 (same version) - export stats now saves straight to Download/MiniGames on Android

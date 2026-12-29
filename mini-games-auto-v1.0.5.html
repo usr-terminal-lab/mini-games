@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Mini Games Auto v1.0.4</title>
+<title>Mini Games Auto v1.0.5</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:#0e1620;color:#e8f1f8;font:16px/1.5 -apple-system,"PingFang SC",sans-serif;padding:18px 18px 40px}
@@ -83,7 +83,7 @@ h1{font-size:19px;margin:0;white-space:nowrap}
 </style></head><body>
 <body data-theme="dark">
 <header>
-  <div class="brand"><h1 id="ttl">Mini Games</h1><button id="ver" class="ver" title="Changelog">v1.0.4</button></div>
+  <div class="brand"><h1 id="ttl">Mini Games</h1><button id="ver" class="ver" title="Changelog">v1.0.5</button></div>
   <div class="acts">
     <button class="ic" id="bAuto" title="Auto play">AUTO</button>
     <button class="ic" id="bMute" title="Sound">&#128266;</button>
@@ -359,7 +359,7 @@ function statsSheet(){
 }
 
 function exportStats(){
-  var out = { app: 'Mini Games', version: '1.0.4-auto', exported: new Date().toISOString(), lang: S.lang, stats: {} };
+  var out = { app: 'Mini Games', version: '1.0.5-auto', exported: new Date().toISOString(), lang: S.lang, stats: {} };
   M.forEach(function(it){
     var o = stat(it.k);
     out.stats[it.k] = { name: it.en, plays: o ? (o.p || 0) : 0, best: o ? o.b : null };
@@ -457,7 +457,7 @@ function helpSheet(){
 
 function logSheet(){
   var zh = S.lang === 'zh';
-  var html = '<div class="h3">v1.0.4 Auto</div>' +
+  var html = '<div class="h3">v1.0.5 Auto</div>' +
     (zh ? '<div>APK 里的导出还是下不来：新增原生保存，直接写进手机 Download 文件夹（MediaStore，无需存储权限），保存完会在面板上显示完整路径。</div>'
         : '<div>Export still would not download inside the APK: added native saving straight into the phone Download folder via MediaStore (no storage permission), and the panel shows the full saved path.</div>') +
     '<div class="h3">v1.1.2</div>' +
@@ -625,7 +625,9 @@ window.__MG_KIND__='auto';window.__MG_VER__='1.0.5';window.__MG_OLDVER__='1.0.4'
   P.sfx = P.sfx !== false; P.vol = P.vol == null ? 0.5 : P.vol; P.timbre = P.timbre || 'sine';
   P.vib = P.vib !== false; P.vibStr = P.vibStr || 1; P.perf = !!P.perf; P.sort = P.sort || 'recent';
   P.layout = P.layout || 'grid'; P.density = P.density || 'normal';
-  if (window.S && window.S.lang) P.lang = P.lang || window.S.lang;
+  var hadLang = !!X.pref && !!X.pref.lang;
+  if (!hadLang && window.S && window.S.lang) P.lang = window.S.lang === 'zh' ? 'zh' : 'en';
+  function bi(zh, en) { return P.lang === 'zh' || P.lang === 'zh-TW' ? zh : en; }
   function save() { try { localStorage.setItem(LK, JSON.stringify(X)); } catch (e) {} }
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
@@ -722,7 +724,13 @@ window.__MG_KIND__='auto';window.__MG_VER__='1.0.5';window.__MG_OLDVER__='1.0.4'
     $('#m120ov').classList.add('on');
     showTab(tab || 'ach');
   }
-  function closePanel() { if ($('#m120ov')) $('#m120ov').classList.remove('on'); }
+  function closePanel() {
+    var ov = $('#m120ov'); if (!ov) return;
+    ov.classList.remove('on');
+    var ttl = $('#m120ttl'), bd = $('#m120body');
+    if (ttl) ttl.textContent = '';
+    if (bd) bd.innerHTML = '';
+  }
   var PAGES = { ach: pgAch, task: pgTask, chal: pgChal, board: pgBoard, list: pgList, theme: pgTheme, set: pgSet, snap: pgSnap, extra: pgExtra, log: pgLog };
   function showTab(id) {
     $$('.m120tab').forEach(function (b) { b.classList.toggle('on', b.dataset.t === id); });
@@ -743,7 +751,7 @@ window.__MG_KIND__='auto';window.__MG_VER__='1.0.5';window.__MG_OLDVER__='1.0.4'
   function unlock(id) {
     if (X.ach[id]) return; X.ach[id] = Date.now(); save();
     var a = ACH.filter(function (x) { return x[0] === id; })[0];
-    toast('🏆 ' + (P.lang === 'en' ? a[2] : a[1]), 'ACH'); tone(880, 0.16); setTimeout(function () { tone(1320, 0.2); }, 130);
+    toast('🏆 ' + bi(a[1], a[2]), 'ACH'); tone(880, 0.16); setTimeout(function () { tone(1320, 0.2); }, 130);
     addPts(50);
   }
   function achInfo(id) { return ACH.filter(function (a) { return a[0] === id; })[0] || ['', id, id]; }
@@ -761,7 +769,7 @@ window.__MG_KIND__='auto';window.__MG_VER__='1.0.5';window.__MG_OLDVER__='1.0.4'
       '<p class="m120p">' + got + '/20 · ' + t('pts') + ' ' + grp(X.pts) + ' · ' + t('lv') + ' ' + lv() + ' <span class="m120badge">' + (window.__MG_VER__ || '') + '</span></p>' +
       '<div class="m120ach">' + ACH.map(function (a) {
         var on = !!X.ach[a[0]];
-        return '<div class="m120ai' + (on ? ' on' : '') + '"><span class="m120aii">' + (on ? '★' : '☆') + '</span><span>' + (P.lang === 'en' ? a[2] : a[1]) + '</span></div>';
+        return '<div class="m120ai' + (on ? ' on' : '') + '"><span class="m120aii">' + (on ? '★' : '☆') + '</span><span>' + bi(a[1], a[2]) + '</span></div>';
       }).join('') + '</div>';
   }
 
@@ -783,7 +791,7 @@ window.__MG_KIND__='auto';window.__MG_VER__='1.0.5';window.__MG_OLDVER__='1.0.4'
     var names = [['热身：任意游戏 1 局', 'Warm-up: 1 round'], ['进阶：刷新一次最佳', 'Advance: beat a best'], ['挑战：连玩 3 局', 'Challenge: 3 in a row']];
     return '<p class="m120p">seed ' + seedOf(today()) + ' · ' + Math.floor(left / 3600) + 'h' + Math.floor((left % 3600) / 60) + 'm ' + t('reset') + '</p>' +
       names.map(function (n, i) { return '<div class="m120li"><span>' + (i + 1) + '. ' + (P.lang === 'en' ? n[1] : n[0]) + '</span><b class="' + (st.s[i] ? 'ok' : '') + '">' + (st.s[i] ? '✓' : '—') + '</b></div>'; }).join('') +
-      '<p class="m120p">' + streak() + ' 天连续</p><div class="m120cal">' + cal + '</div>';
+      '<p class="m120p">' + streak() + bi(' 天连续', '-day streak') + '</p><div class="m120cal">' + cal + '</div>';
   }
 
   /* ---------- 4 tasks ---------- */
@@ -797,7 +805,7 @@ window.__MG_KIND__='auto';window.__MG_VER__='1.0.5';window.__MG_OLDVER__='1.0.4'
   function pgTask() {
     return '<p class="m120p">' + today() + '</p>' + tlist().map(function (k) {
       var c = Math.min(k.need, (X.taskDay === today() && X.tasks[k.id]) || 0), done = c >= k.need, claimed = X.tasks['c_' + k.id] === today();
-      return '<div class="m120li"><span>' + (P.lang === 'en' ? k.n[1] : k.n[0]) + ' ' + c + '/' + k.need + '</span><b>' +
+      return '<div class="m120li"><span>' + bi(k.n[0], k.n[1]) + ' ' + c + '/' + k.need + '</span><b>' +
         (claimed ? '<i class="m120dim">' + t('claimed') + '</i>' : '<button class="m120btn pri sm" data-claim="' + k.id + '"' + (done ? '' : ' disabled') + '>' + t('claim') + '</button>') + '</b></div>';
     }).join('');
   }
@@ -967,14 +975,15 @@ window.__MG_KIND__='auto';window.__MG_VER__='1.0.5';window.__MG_OLDVER__='1.0.4'
     }
     if (KIND === 'custom') {
       return '<p class="m120p">enable / disable · ' + games().length + '</p>' + games().map(function (g) {
-        return '<label class="m120li"><span>' + (P.lang === 'en' ? g.en : g.zh) + '</span><input type="checkbox" data-en="' + g.k + '"' + (X.enabled[g.k] !== false ? ' checked' : '') + '></label>';
+        return '<label class="m120li"><span>' + bi(g.zh, g.en) + '</span><input type="checkbox" data-en="' + g.k + '"' + (X.enabled[g.k] !== false ? ' checked' : '') + '></label>';
       }).join('') +
         '<label class="m120li"><span>layout</span><select id="m120lay" class="m120sel"><option>grid</option><option>list</option></select></label>' +
         '<label class="m120li"><span>density</span><select id="m120den" class="m120sel"><option>compact</option><option>normal</option><option>roomy</option></select></label>' +
         '<p class="m120p">per-game colour · ' + Object.keys(X.gameColor).length + '</p>' + games().slice(0, 6).map(function (g) {
-          return '<label class="m120li"><span>' + (P.lang === 'en' ? g.en : g.zh) + '</span><input type="color" data-col="' + g.k + '" value="' + (X.gameColor[g.k] || P.accent) + '" class="m120color sm"></label>';
+          return '<label class="m120li"><span>' + bi(g.zh, g.en) + '</span><input type="color" data-col="' + g.k + '" value="' + (X.gameColor[g.k] || P.accent) + '" class="m120color sm"></label>';
         }).join('');
     }
+    if (KIND === 'main') return '<p class="m120p">' + bi('主仓库只装附加功能：成就、任务、挑战、数据、主题、设置、快照、更新，不含三线专属面板。', 'Main repo ships the shared add-ons only: achievements, tasks, challenge, data, theme, settings, snapshots, changelog. No line-specific panels.') + '</p>';
     return '<p class="m120p">log stream · ' + X.debugLog.length + ' events</p>' +
       '<div class="m120row"><button class="m120btn sm" id="m120lvl">level: ' + X.dbgLvl + '</button><button class="m120btn sm" id="m120lstop">' + (X.dbgStop ? 'resume' : 'pause') + '</button><button class="m120btn sm" id="m120lsnap">state snapshot</button><button class="m120btn sm" id="m120self">self-check</button></div>' +
       '<pre class="m120pre" id="m120dbg">' + (X.debugLog.filter(function (r) { return X.dbgLvl === 'all' || r.lv === X.dbgLvl; }).slice(-50).reverse().map(function (r) { return r.t + ' [' + r.lv + '] ' + r.m; }).join('\n') || 'no events') + '</pre>' +
@@ -1024,15 +1033,19 @@ window.__MG_KIND__='auto';window.__MG_VER__='1.0.5';window.__MG_OLDVER__='1.0.4'
       if ($('#m120tb')) { $('#m120tb').value = P.timbre; $('#m120tb').onchange = function () { P.timbre = this.value; save(); tone(660, 0.12); }; }
       if ($('#m120vib')) $('#m120vib').onchange = function () { P.vib = this.checked; save(); buzz(30); };
       if ($('#m120vs')) { $('#m120vs').value = String(P.vibStr); $('#m120vs').onchange = function () { P.vibStr = +this.value; save(); buzz(40); }; }
-      if ($('#m120lang')) { $('#m120lang').value = P.lang; $('#m120lang').onchange = function () { P.lang = this.value; save(); unlock('lang2'); showTab('theme'); }; }
+      if ($('#m120lang')) { $('#m120lang').value = P.lang; $('#m120lang').onchange = function () {
+        P.lang = this.value; save(); unlock('lang2');
+        try { if (window.S) { window.S.lang = P.lang === 'zh' ? 'zh' : 'en'; window.saveS && window.saveS(); window.render && window.render(); } } catch (e) {}
+        refreshUi(); showTab('theme');
+      }; }
       if ($('#m120perf')) $('#m120perf').onchange = function () { P.perf = this.checked; save(); perfLoop(); };
     }
     if (id === 'set') {
       if ($('#m120exp')) $('#m120exp').onclick = exportFile;
       if ($('#m120impbtn')) $('#m120impbtn').onclick = function () { $('#m120file').click(); };
       if ($('#m120file')) $('#m120file').onchange = function () { var f = this.files[0]; if (!f) return; var r = new FileReader(); r.onload = function () { importText(r.result); }; r.readAsText(f); };
-      if ($('#m120reset')) $('#m120reset').onclick = function () { confirmBox('Reset all settings?', function () { delete localStorage[LK]; location.reload(); }, t('reset')); };
-      if ($('#m120clear')) $('#m120clear').onclick = function () { confirmBox('Clear local cache for this app?', function () { localStorage.clear(); location.reload(); }, 'clear'); };
+      if ($('#m120reset')) $('#m120reset').onclick = function () { confirmBox(bi('重置全部设置？', 'Reset all settings?'), function () { delete localStorage[LK]; location.reload(); }, t('reset')); };
+      if ($('#m120clear')) $('#m120clear').onclick = function () { confirmBox(bi('清空本应用全部本地缓存？', 'Clear all local cache for this app?'), function () { localStorage.clear(); location.reload(); }, bi('清空', 'clear')); };
     }
     if (id === 'extra') bindExtra();
   }
@@ -1093,6 +1106,35 @@ window.__MG_KIND__='auto';window.__MG_VER__='1.0.5';window.__MG_OLDVER__='1.0.4'
   }
 
   /* ---------- 12 keys / 13 gestures ---------- */
+  function hookLang() {
+    var en = document.getElementById('aen'), zh = document.getElementById('azh');
+    function sync(l) { P.lang = l; X.pref.lang = l; save(); refreshUi(); }
+    if (en) en.addEventListener('click', function () { setTimeout(function () { sync('en'); }, 0); });
+    if (zh) zh.addEventListener('click', function () { setTimeout(function () { sync('zh'); }, 0); });
+  }
+  function syncDbgLabel() {
+    var tog = document.getElementById('dbgtog');
+    if (!tog) return;
+    var txt = tog.textContent.trim();
+    var isOpen = txt === '收起' || txt === 'hide';
+    tog.textContent = isOpen ? bi('收起', 'hide') : bi('展开', 'show');
+  }
+  function refreshUi() {
+    syncDbgLabel();
+    window.__mgRefresh = (window.__mgRefresh || 0) + 1;
+    ui();
+    var f = document.getElementById('m120fab');
+    if (f) { f.textContent = t('more'); f.setAttribute('aria-label', t('more')); }
+    var tst = document.getElementById('m120toast');
+    if (tst) { tst.className = 'm120toast'; tst.textContent = ''; }
+    var open = document.getElementById('m120ov');
+    if (!open || !open.classList.contains('on')) return;
+    var ttl = (document.getElementById('m120ttl') || {}).textContent || '';
+    if (/Tutorial/.test(ttl)) { tutorial(); return; }
+    if (/Help/.test(ttl)) { helpCenter(); return; }
+    var cur = (document.querySelector('.m120tab.on') || {}).dataset;
+    if (cur) openPanel(cur.t); else openPanel('ach');
+  }
   function keymap() {
     document.addEventListener('keydown', function (e) {
       var tag = (document.activeElement && document.activeElement.tagName) || '';
@@ -1136,16 +1178,16 @@ window.__MG_KIND__='auto';window.__MG_VER__='1.0.5';window.__MG_OLDVER__='1.0.4'
   function tutorial() {
     var steps = [['“更多”里是成就、任务、挑战、数据、列表、主题、设置、快照、专属、更新', 'More holds achievements, tasks, challenge, data, library, theme, settings, snapshots, extra, changelog'], ['左滑返回，Esc 关闭，数字键 1–9 直接开卡', 'Swipe back, Esc closes, 1-9 open cards'], ['长按卡片出菜单：开玩 / 收藏 / 帮助 / 配色', 'Long-press a card for play / fav / help / colour'], ['导出会走原生保存到 Download/MiniGames', 'Export saves natively into Download/MiniGames']];
     ui(); $('#m120ttl').textContent = 'Tutorial';
-    $('#m120body').innerHTML = '<ol class="m120ol">' + steps.map(function (s) { return '<li>' + (P.lang === 'en' ? s[1] : s[0]) + '</li>'; }).join('') + '</ol><button class="m120btn pri" id="m120tutok">' + t('done') + '</button>';
+    $('#m120body').innerHTML = '<ol class="m120ol">' + steps.map(function (s) { return '<li>' + bi(s[0], s[1]) + '</li>'; }).join('') + '</ol><button class="m120btn pri" id="m120tutok">' + t('done') + '</button>';
     $('#m120ov').classList.add('on');
     $('#m120tutok').onclick = function () { X.tut = 1; save(); closePanel(); };
   }
   function helpCenter() {
     ui(); $('#m120ttl').textContent = 'Help';
     $('#m120body').innerHTML = '<p class="m120p">FAQ</p>' +
-      '<div class="m120li"><span>导出没反应？</span><b>原生保存到 Download/MiniGames</b></div>' +
-      '<div class="m120li"><span>怎么返回？</span><b>左滑 / Esc / 返回键</b></div>' +
-      '<div class="m120li"><span>怎么清缓存？</span><b>设置 → clear cache</b></div>' +
+      '<div class="m120li"><span>' + bi('导出没反应？', 'Export does nothing?') + '</span><b>' + bi('原生保存到 Download/MiniGames', 'native save to Download/MiniGames') + '</b></div>' +
+      '<div class="m120li"><span>' + bi('怎么返回？', 'How to go back?') + '</span><b>' + bi('左滑 / Esc / 返回键', 'swipe / Esc / back button') + '</b></div>' +
+      '<div class="m120li"><span>' + bi('怎么清缓存？', 'Clear cache?') + '</span><b>Settings → clear</b></div>' +
       '<p class="m120p">keys</p><pre class="m120pre">/  search\n1-9 open card\nEsc close\nF fullscreen\nM mute\nT tutorial\n? this page</pre>';
     $('#m120ov').classList.add('on');
   }
@@ -1254,7 +1296,7 @@ window.__MG_KIND__='auto';window.__MG_VER__='1.0.5';window.__MG_OLDVER__='1.0.4'
   function boot() {
     try {
       fixVer();
-      ui(); wrapScore(); wrapPlay(); hookSearch(); keymap();
+      ui(); wrapScore(); wrapPlay(); hookSearch(); keymap(); hookLang(); syncDbgLabel();
       document.body.dataset.mglayout = P.layout; document.body.dataset.mgden = P.density;
       if (!X.tut) setTimeout(tutorial, 600);
       X.seenVer = window.__MG_VER__ || X.seenVer; save();
