@@ -2,11 +2,11 @@
 
 A single-file collection of **17 lightweight browser mini games** — mobile friendly, no build step, no dependency, works offline from one HTML file.
 
-Version **v1.1.8** · bilingual (English / 中文) · Android APK · Debian package · GitHub Pages
+Version **v1.1.9** (2027 Edition) · bilingual (English / 中文) · Android APK · Debian package · GitHub Pages
 
 ## Screenshots
 
-All shots are the real page from the v1.1.8 release, opened at phone width.
+All shots are the real page from the v1.1.8 release (the 1.1.9 page is the same 17 games plus the New Year popup), opened at phone width.
 
 | Home — 17 games | Chinese Chess vs computer | Go (9×9) vs computer |
 |---|---|---|
@@ -22,29 +22,25 @@ https://usr-terminal-lab.github.io/mini-games/
 
 ## Download the single file (offline)
 
-https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.8/mini-games-main-addon-v1.1.8.html
+https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.9/mini-games-1.1.9.html
 
 Save the file and open it in any browser — no server, no install, works offline.
 (GitHub Pages shows the latest version only; the release link always works as a fallback.)
 
 ## Android APK
 
-https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.8/mini-games-main-addon-v1.1.8.apk
+https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.9/mini-games-1.1.9.apk
 
-Install it on an Android phone and tap the icon — the same games run offline inside the app. No Python, no browser, no internet. minSdk 21, targetSdk 34, self-signed, so allow "install from unknown sources" when the phone asks.
+This is a **native Android app** (Kotlin, no WebView, no bundled HTML): all 17 games run on **Mini Games Engine-V2** (a small Kotlin game loop with scenes, tweens, particles and synthesized sound). It shares one save file with the other Mini Games apps (`sharedUserId="com.minigames.user"`), checks for updates, and asks for the permissions it needs on first start. minSdk 21, targetSdk 34, self-signed, so allow "install from unknown sources" when the phone asks.
 
-Add-on patches for the same version (smaller APKs, one feature each) are attached to the same release:
-
-- `mini-games-main-patch.apk` — phone mode (bottom one-hand button bar, bigger controls)
-- `mini-games-main-patch-allgames.apk` / `-allgames2.apk` — "played every game" achievement scanning
-- `mini-games-main-patch-icon.apk` — the current green "mini Games" icon
+One-tap installer for the whole family (main, auto, custom, debug and the shared user system): https://github.com/usr-terminal-lab/mini-games-installer
 
 ## Linux (Debian / Ubuntu)
 
-https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.8/minigames_1.1.8-3_all.deb
+https://github.com/usr-terminal-lab/mini-games/releases/download/v1.1.9/minigames_1.1.9-1_all.deb
 
 ```
-sudo dpkg -i minigames_1.1.8-3_all.deb
+sudo dpkg -i minigames_1.1.9-1_all.deb
 minigames          # or launch "Mini Games" from your app menu
 ```
 
@@ -62,12 +58,12 @@ A self-hosted flat repository on GitHub Pages (`Packages` + the `.deb` in the re
 
 ## Debian / Ubuntu source package (3.0 quilt)
 
-Attached to the same release: `minigames_1.1.8-3.dsc`, `minigames_1.1.8.orig.tar.gz`, `minigames_1.1.8-3.debian.tar.xz`.
+Attached to the same release: `minigames_1.1.9-1.dsc`, `minigames_1.1.9.orig.tar.gz`, `minigames_1.1.9-1.debian.tar.xz`.
 
 ```
 sudo apt install dpkg-dev debhelper
-dpkg-source -x minigames_1.1.8-3.dsc
-cd minigames-1.1.8
+dpkg-source -x minigames_1.1.9-1.dsc
+cd minigames-1.1.9
 dpkg-buildpackage -us -uc -b
 ```
 
@@ -98,6 +94,12 @@ https://github.com/usr-terminal-lab/mini-games-achievement-triggers
 - A new version number only when there is a real new feature.
 - Bug fixes ship as extra assets on the **existing** release, not as a new version.
 - Old releases and their files stay online forever — no dead links.
+
+## Notes on 1.1.9 (2027 Edition, released Dec 31, 2026)
+
+- Official release based on 1.1.8: the same 17 browser games in one HTML file, plus the New Year popup (from Dec 31 23:58 to Jan 7).
+- Android: rewritten as a native Kotlin app on Mini Games Engine-V2 with all 17 games; the earlier 4-game preview is replaced.
+- Release assets: `mini-games-1.1.9.html`, `mini-games-1.1.9.apk`, `minigames_1.1.9-1_all.deb`, the APK source zip and the three Debian source files.
 
 ## Notes on 1.1.8
 

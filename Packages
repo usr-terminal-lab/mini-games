@@ -1,4 +1,20 @@
 Package: minigames
+Version: 1.1.9-1
+Architecture: all
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Installed-Size: 339
+Depends: sensible-utils | xdg-utils
+Recommends: chromium | firefox | google-chrome-stable
+Section: web
+Priority: optional
+Homepage: https://github.com/usr-terminal-lab/mini-games
+Filename: ./minigames_1.1.9-1_all.deb
+Size: 116108
+MD5sum: 536b8b1391563ef2ac11fbf9a4b4c1f7
+SHA256: f76c64fa370da72c8c581dcc482ed2418563b84c7fb0934f8910c2770406dae6
+Description: 17 offline mini games; 1.1.9 is the 2027 Edition official release with a New Year popup
+
+Package: minigames
 Version: 1.1.8-3
 Architecture: all
 Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
