@@ -26,25 +26,25 @@
     {
       "key": "auto",
       "pkg": "com.usrterminal.minigames.auto",
-      "versionCode": 8,
-      "version": "1.1.9",
-      "file": "mini-games-auto-1.1.9.apk",
+      "versionCode": 9,
+      "version": "1.1.0",
+      "file": "mini-games-auto-1.1.0.apk",
       "size": 964462
     },
     {
       "key": "custom",
       "pkg": "com.usrterminal.minigames.custom",
-      "versionCode": 8,
-      "version": "1.1.9",
-      "file": "mini-games-custom-1.1.9.apk",
+      "versionCode": 9,
+      "version": "1.1.0",
+      "file": "mini-games-custom-1.1.0.apk",
       "size": 964462
     },
     {
       "key": "debug",
       "pkg": "com.usrterminal.minigames.debug",
-      "versionCode": 8,
-      "version": "1.1.9",
-      "file": "mini-games-debug-1.1.9.apk",
+      "versionCode": 9,
+      "version": "1.1.0",
+      "file": "mini-games-debug-1.1.0.apk",
       "size": 968558
     }
   ]
