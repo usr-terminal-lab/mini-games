@@ -1642,7 +1642,7 @@ window.__MG_KIND__='main';window.__MG_VER__='1.2.0-preview';window.__MG_OLDVER__
     if (d.t === 'cell') { if (vsG.b[d.i] == null) { vsG.b[d.i] = 'o'; vsG.turn = 'm'; } vsCheckTtt(); vsRender(); return; }
     if (d.t === 'pick') { vsG.peerPick = d.v; vsResolveRps(); return; }
     if (d.t === 'tap') { vsG.peerMs = +d.ms || 0; vsResolveReaction(); return; }
-    if (d.t === 'score') { vsG.peerScore = +d.v || 0; vsResolveBalloon(); return; }
+    if (d.t === 'score') { if (d.live) { vsG.peerLive = +d.v || 0; vsRender(); return; } vsG.peerScore = +d.v || 0; vsResolveBalloon(); return; }
     if (d.t === 'draw') { if (!vsG.over) { VSS.games++; save(); } vsG.over = true; vsG.note = bi('平局', 'draw'); vsClearTimers(); vsRender(); return; }
     if (d.t === 'fin') {
       var mineFin = d.win === vsMe;
