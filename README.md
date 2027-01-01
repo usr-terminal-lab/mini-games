@@ -4,6 +4,23 @@ A single-file collection of **17 lightweight browser mini games** — mobile fri
 
 Version **v1.1.9** (2027 Edition) · bilingual (English / 中文) · Android APK · Debian package · GitHub Pages
 
+## Repository layout
+
+This one repository holds the whole Mini Games family. The main edition lives at the root; every other edition is a folder with its own full history:
+
+| Folder | Edition | Version line |
+|---|---|---|
+| root | main edition, 17 games | 1.1.x |
+| `auto/` | fully automatic edition | 1.0.x |
+| `custom/` | custom edition | 1.0.x |
+| `debug/` | debug edition | 1.0.x |
+| `installer/` | one-tap installer | 1.0.x |
+| `user/` | shared user system (background app) | 1.0.x |
+| `achievement-triggers/` | achievement trigger table | 1.0.0 |
+| `premium/` | free enhanced edition (planned) | – |
+
+Each folder keeps its own version number. Install packages (`.apk`, `.deb`) stay inside each folder so they can be downloaded directly.
+
 ## Screenshots
 
 All shots are the real page from the v1.1.8 release (the 1.1.9 page is the same 17 games plus the New Year popup), opened at phone width.
