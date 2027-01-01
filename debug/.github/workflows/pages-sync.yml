@@ -1,0 +1,60 @@
+name: Sync Pages from release
+
+on:
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages-sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pick newest release
+        id: rel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "tag=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 1 --json tagName --jq '.[0].tagName')" >> "$GITHUB_OUTPUT"
+      - name: Download html and deb
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p _rel
+          gh release download "${{ steps.rel.outputs.tag }}" --repo "$GITHUB_REPOSITORY" --dir _rel --clobber --pattern '*.html' --pattern '*.deb'
+      - name: Refresh root files
+        run: |
+          set -euo pipefail
+          html=$(ls _rel/*.html | head -n1)
+          deb=$(ls _rel/*.deb | head -n1)
+          html_name=$(basename "$html")
+          cp -f "$html" "$html_name"
+          cp -f "$html" index.html
+          cp -f "$deb" .
+          {
+            dpkg-deb -f "$deb" Package Version Architecture Maintainer Installed-Size Depends Recommends Section Priority Homepage
+            echo "Filename: ./$(basename "$deb")"
+            echo "Size: $(stat -c%s "$deb")"
+            echo "MD5sum: $(md5sum "$deb" | cut -d' ' -f1)"
+            echo "SHA256: $(sha256sum "$deb" | cut -d' ' -f1)"
+            dpkg-deb -f "$deb" Description
+          } > Packages
+          rm -rf _rel
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to update."
+          else
+            git commit -m "Pages: sync to ${{ steps.rel.outputs.tag }}"
+            git push
+          fi

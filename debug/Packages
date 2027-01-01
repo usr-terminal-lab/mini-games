@@ -1,0 +1,27 @@
+Package: minigames-debug
+Version: 1.0.4-1
+Architecture: all
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Installed-Size: 219
+Depends: sensible-utils | xdg-utils
+Recommends: google-chrome-stable
+Section: web
+Priority: optional
+Homepage: https://github.com/usr-terminal-lab/debug-mini-games
+Filename: ./minigames-debug_1.0.4-1_all.deb
+Size: 86510
+MD5sum: 03bd50a1326572ff408247ba3224b272
+SHA256: 8c8d67d8beee81e1f397ca8e406bff63d8298912c8e995252fa78dd06a25809b
+13 offline browser mini games, debug build
+ The debug build of the single-file Mini Games collection: the same 13
+ lightweight browser mini games (Guess the Number, Spin Wheel, Rock
+ Paper Scissors, Sliding Puzzle, Whack-a-Mole, Balloon Pop, Breakout,
+ Tic-Tac-Toe, Catch Fruit, Reaction Test, Dodge Asteroids, Pong Duel and
+ Mini Piano) with a bilingual English/Chinese interface, plus an
+ on-page DEBUG panel.
+ .
+ The panel is the capsule at the bottom right corner. Expand it to see
+ the build version, the current game, iframe state, document size,
+ viewport, uptime, JS heap, storage keys and user agent. JavaScript
+ errors and unhandled rejections are captured and can be copied or
+ cleared. Launcher: minigames-debug.
