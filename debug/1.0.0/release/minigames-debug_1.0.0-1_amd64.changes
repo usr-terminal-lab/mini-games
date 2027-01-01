@@ -1,0 +1,40 @@
+Format: 1.8
+Date: Sun, 20 Dec 2026 14:20:00 +0800
+Source: minigames-debug
+Binary: minigames-debug
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.0.0-1
+Distribution: jammy
+Urgency: medium
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Changed-By: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Description:
+ minigames-debug - 13 offline browser mini games, debug build
+Changes:
+ minigames-debug (1.0.0-1) jammy; urgency=medium
+ .
+   * First debug build, based on upstream 1.0.7.
+   * Adds an on-page DEBUG panel (version, game, iframe state, doc size,
+     viewport, uptime, JS heap, storage, user agent, error log with copy
+     and clear buttons).
+   * Separate package and launcher (minigames-debug) so it can be
+     installed alongside the stable minigames package.
+Checksums-Sha1:
+ 7e0abd000bbca3b6f869dcccf1daaf6c2dae1011 1071 minigames-debug_1.0.0-1.dsc
+ 093be9c16643191172668da8f3f139c8538d5944 21054 minigames-debug_1.0.0.orig.tar.gz
+ cc71827ca7b749e1a765a7aac04c3ba16007474d 63528 minigames-debug_1.0.0-1.debian.tar.xz
+ 9bab963f774276931d96448250d9a01093b2dc40 82974 minigames-debug_1.0.0-1_all.deb
+ 5b598b6946964d6e736a287ad502490df997c044 6255 minigames-debug_1.0.0-1_amd64.buildinfo
+Checksums-Sha256:
+ b2ce2b54721c9ae8645b3937bf55e8715863f0c86790110b85b271d77ee9cbc2 1071 minigames-debug_1.0.0-1.dsc
+ cdb9247bcb13e55c537cb323263cc5f27461072982c23ed79d1f7ca844be109f 21054 minigames-debug_1.0.0.orig.tar.gz
+ 17b966d70694f94fc3c6a7221332983ff5c679da8afecc4b53198073e6ac2197 63528 minigames-debug_1.0.0-1.debian.tar.xz
+ cce9a709745691f6fe35003224db7d2fbf68360e15ef65e038fb1f46b458f971 82974 minigames-debug_1.0.0-1_all.deb
+ 793bad480d203ac2e4ecd89761e80df293c823a3a9c0bd59d9fc2a5049e77536 6255 minigames-debug_1.0.0-1_amd64.buildinfo
+Files:
+ d5a6c9e2d397b93c31d5c3727dd67ced 1071 web optional minigames-debug_1.0.0-1.dsc
+ 502f144c77d9d03311f9d66a0b505c6a 21054 web optional minigames-debug_1.0.0.orig.tar.gz
+ b77f68159731faea2231b95f127c850c 63528 web optional minigames-debug_1.0.0-1.debian.tar.xz
+ b5d98e5c5591d66f78363bd5287d6cae 82974 web optional minigames-debug_1.0.0-1_all.deb
+ 4ff412ecfafa7429aec21fe5cca7511f 6255 web optional minigames-debug_1.0.0-1_amd64.buildinfo

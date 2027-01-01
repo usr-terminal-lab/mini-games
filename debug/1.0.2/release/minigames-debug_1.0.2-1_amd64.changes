@@ -1,0 +1,38 @@
+Format: 1.8
+Date: Sun, 20 Dec 2026 17:26:48 +0800
+Source: minigames-debug
+Binary: minigames-debug
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.0.2-1
+Distribution: jammy
+Urgency: medium
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Changed-By: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Description:
+ minigames-debug - 13 offline browser mini games, debug build
+Changes:
+ minigames-debug (1.0.2-1) jammy; urgency=medium
+ .
+   * Rebased on Mini Games 1.0.9: the whole single-file HTML is replaced
+     with the 1.0.9 build (English Balloon Pop now says "points" instead
+     of the Chinese unit), and the on-page DEBUG panel is kept and
+     relabelled DEBUG 1.0.2 with base 1.0.9.
+Checksums-Sha1:
+ 7dd3cc02d85c1152d2ed2989c39e50e8e5ecde20 1071 minigames-debug_1.0.2-1.dsc
+ f4c55f8426f339953d3a14580e1089ae54e001be 21899 minigames-debug_1.0.2.orig.tar.gz
+ 62be43e1e80d5a40ca0ca014b3f01e7fabc886b5 63976 minigames-debug_1.0.2-1.debian.tar.xz
+ efafdcbad1270ee05e70f03a51e8f2a85a1c346f 84362 minigames-debug_1.0.2-1_all.deb
+ a44c979cae65b9ddb2ddcca57667142645555e75 6255 minigames-debug_1.0.2-1_amd64.buildinfo
+Checksums-Sha256:
+ 662f9099436ab622ec2ee30e5490c18b63a02968503b7d3b124c2ee8f1a94af7 1071 minigames-debug_1.0.2-1.dsc
+ 2dc6598a510645cceff2096d32660188fe39bbd4ee94240e3df5cdf550c8bf22 21899 minigames-debug_1.0.2.orig.tar.gz
+ ae9b540f1c02de5b218aaae22720c325bfa3e87af93bfc7d3ac525a2c0ae70e8 63976 minigames-debug_1.0.2-1.debian.tar.xz
+ 8fec68997d37c54e1e59c849a573475641e36c328aa3c96ee2dd128f856e92db 84362 minigames-debug_1.0.2-1_all.deb
+ d642e5af84cd8a30df50589db5238c41a89818c8a7d9eb877c75cce6a6c58b4f 6255 minigames-debug_1.0.2-1_amd64.buildinfo
+Files:
+ e5e5734632954ec136bb2d855a16a693 1071 web optional minigames-debug_1.0.2-1.dsc
+ 88ced0d6b3204a0a7bac67e256134438 21899 web optional minigames-debug_1.0.2.orig.tar.gz
+ 9c96aba8f84b494cf04850093b67e5fa 63976 web optional minigames-debug_1.0.2-1.debian.tar.xz
+ e28f7230645ca1dd755070362ffec13e 84362 web optional minigames-debug_1.0.2-1_all.deb
+ 22b0eb65f997642f4186d48dcd15b595 6255 web optional minigames-debug_1.0.2-1_amd64.buildinfo

@@ -1,0 +1,37 @@
+Format: 1.8
+Date: Sun, 20 Dec 2026 17:37:42 +0800
+Source: minigames-debug
+Binary: minigames-debug
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.0.3-1
+Distribution: jammy
+Urgency: medium
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Changed-By: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Description:
+ minigames-debug - 13 offline browser mini games, debug build
+Changes:
+ minigames-debug (1.0.3-1) jammy; urgency=medium
+ .
+   * The debug capsule can be dragged: hold the green bar and move it
+     anywhere on screen, and the position is remembered in localStorage.
+     A tap still opens and closes the panel.
+Checksums-Sha1:
+ d3c247e9439de9daa280ccaf6609ae47d401975b 1071 minigames-debug_1.0.3-1.dsc
+ 6eaa241968f25b5401e45631e59ff419fbd3fded 22413 minigames-debug_1.0.3.orig.tar.gz
+ 307aca928feab6c486f115c3cf40ba8752738892 64056 minigames-debug_1.0.3-1.debian.tar.xz
+ 9d80dca51c2d501767785de1057ca2fce2bafc59 84936 minigames-debug_1.0.3-1_all.deb
+ 5e0344c71e8a41e6872c59b54aa2caf30bd0fdf4 6255 minigames-debug_1.0.3-1_amd64.buildinfo
+Checksums-Sha256:
+ f61fbb80f9fe06e2318b16effb51df10713117ce61c2432d51c32f49bc252454 1071 minigames-debug_1.0.3-1.dsc
+ 9b005d1a9122bfdf03929b5d67c92a0ce70e9162f0c5ac6a2671f5b6250bff75 22413 minigames-debug_1.0.3.orig.tar.gz
+ 40c63c3d8d3c228471a435c65cd0eb058bbf9e36df70ca5e41ca6ff64659d045 64056 minigames-debug_1.0.3-1.debian.tar.xz
+ e6488a6d9da35ef2663c7e344751612000a59ef312dee6e34cfb9d9aec93d956 84936 minigames-debug_1.0.3-1_all.deb
+ be0b58cc704325ab894fd031318b90c47ab7f26633a6779327101f08f82dff95 6255 minigames-debug_1.0.3-1_amd64.buildinfo
+Files:
+ 69bf4d59a9736608497cb8b43dbf86ff 1071 web optional minigames-debug_1.0.3-1.dsc
+ 73ca8db34891f1c6415a52f4a8e3cf5c 22413 web optional minigames-debug_1.0.3.orig.tar.gz
+ ae4d0bf0a69ed199b7e74f7abe7faede 64056 web optional minigames-debug_1.0.3-1.debian.tar.xz
+ 63c161d0d58bd84c5aabdab51fea9f68 84936 web optional minigames-debug_1.0.3-1_all.deb
+ b73ca763108dc6ddd6356a911388e941 6255 web optional minigames-debug_1.0.3-1_amd64.buildinfo

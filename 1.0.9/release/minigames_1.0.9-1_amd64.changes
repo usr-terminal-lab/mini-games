@@ -1,0 +1,38 @@
+Format: 1.8
+Date: Sun, 20 Dec 2026 17:20:00 +0800
+Source: minigames
+Binary: minigames
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.0.9-1
+Distribution: jammy
+Urgency: medium
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Changed-By: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Description:
+ minigames  - 13 offline single-file browser mini games
+Changes:
+ minigames (1.0.9-1) jammy; urgency=medium
+ .
+   * New upstream release 1.0.9.
+   * Fixed an untranslated Chinese unit on the English Balloon Pop page: the
+     end-of-round line read "Nice! 120 分" / "Time's up! 90 分" in the English
+     UI. It now reads "Nice! 120 points" / "Time's up! 90 points".
+Checksums-Sha1:
+ f3ef72e8e150b52df3de6cc3e12db66492713221 999 minigames_1.0.9-1.dsc
+ aeb73db93585b071faca05dd148eece286a64723 19616 minigames_1.0.9.orig.tar.gz
+ c685b1cab37f5dba764da8d0d16aa163c99c2088 63868 minigames_1.0.9-1.debian.tar.xz
+ 9a14f3f168b1ef57c53337ec49863dca7f30e25b 82678 minigames_1.0.9-1_all.deb
+ 5f08daf4b90d206736f4f4bad9c7ca7008dfedbe 6204 minigames_1.0.9-1_amd64.buildinfo
+Checksums-Sha256:
+ 5c98bcf95b9d6662561d9b3364555a29789516484535d09000250834fdf5bc77 999 minigames_1.0.9-1.dsc
+ 882567a7280a12eb9ac6cbc66f17de89a87b91c11ccdac25f224b29a3de99ec8 19616 minigames_1.0.9.orig.tar.gz
+ e569dc197b4f0df1a5bad6aefdbb4da55d7395a4339a82d464b530cd35b37602 63868 minigames_1.0.9-1.debian.tar.xz
+ 712c37b4c6dff03b9a305baeddeb51cfabab24d20393572e4c05689ab2990f99 82678 minigames_1.0.9-1_all.deb
+ d8bd6f5e3c6fe91092446b459fa4da5393d2ca025ebac23ceeec683fd8f13f98 6204 minigames_1.0.9-1_amd64.buildinfo
+Files:
+ 74925c9c6968d9e1a3fdf0335f26e083 999 web optional minigames_1.0.9-1.dsc
+ 74fbf31589ec530ecf10ac5ff8bd7e9b 19616 web optional minigames_1.0.9.orig.tar.gz
+ b9d506fa0053c6fdfdaa4040d2eb6db2 63868 web optional minigames_1.0.9-1.debian.tar.xz
+ cb4169bfe4c4f86213da3ceaa312bd2e 82678 web optional minigames_1.0.9-1_all.deb
+ 0819956ccc32683e382b775b340ab2b6 6204 web optional minigames_1.0.9-1_amd64.buildinfo

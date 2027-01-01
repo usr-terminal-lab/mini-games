@@ -1,0 +1,41 @@
+Format: 1.8
+Date: Sun, 20 Dec 2026 13:40:00 +0800
+Source: minigames
+Binary: minigames
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.0.7-1
+Distribution: jammy
+Urgency: medium
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Changed-By: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Description:
+ minigames  - 13 offline single-file browser mini games
+Changes:
+ minigames (1.0.7-1) jammy; urgency=medium
+ .
+   * New upstream release 1.0.7.
+   * Fixed wrong how-to-play text: the sliding puzzle is a 3x3 grid of
+     eight colour tiles (no numbers), the move counter sits above the
+     board, and you can swipe as well as tap. The old text claimed
+     "1 to 15" and "top left", which did not match the game.
+   * Added a how-to-play line to the timed spinner page (it had none)
+     and corrected the spinner and rock-paper-scissors descriptions.
+Checksums-Sha1:
+ 676830b85743c9d8eadf3bc2d8c8f5f84db1afc9 999 minigames_1.0.7-1.dsc
+ 8f82a2857ad895a7826472da3a62cec23d6ce3a8 19606 minigames_1.0.7.orig.tar.gz
+ f165870f84c5939b5d9b201231380e3f4dfeeceb 63620 minigames_1.0.7-1.debian.tar.xz
+ fc61bc01bfc627af31bce02be7d3b06b474cd851 82386 minigames_1.0.7-1_all.deb
+ c35800fdb9002ed71a2d694474705d79b4735102 6204 minigames_1.0.7-1_amd64.buildinfo
+Checksums-Sha256:
+ 45683ac6b04adb5abe6acb413380bd54de726fe24cc0c23f0f0d52411d554b55 999 minigames_1.0.7-1.dsc
+ c1e95d65dc3301e2cfddc5984c8d4671548e170851c301e526c9cab4924e6acb 19606 minigames_1.0.7.orig.tar.gz
+ c941b713214ca1b8e9f2a3e60aa839d51950e27fe113a616b7e7ec893ecbc15e 63620 minigames_1.0.7-1.debian.tar.xz
+ 3b221f102ad4b1e7a348155a766dabedefe4599ac50d16ee33969eb43e4e97f2 82386 minigames_1.0.7-1_all.deb
+ 50cfdf36182b3e8e7c4ff011257cb0e23702e2fac57974737a43a1fc8f4321e7 6204 minigames_1.0.7-1_amd64.buildinfo
+Files:
+ 73f222deac4a29e4d32dcaf402e516a9 999 web optional minigames_1.0.7-1.dsc
+ 6ba4fa0b574034a2417071cf3cac2191 19606 web optional minigames_1.0.7.orig.tar.gz
+ 55dfaf7d9dd2efd87bbd1860d21d2bf0 63620 web optional minigames_1.0.7-1.debian.tar.xz
+ 54f4b3667f7ac717518dba0e47825968 82386 web optional minigames_1.0.7-1_all.deb
+ ec5fc5f3a25aa9a8e1ab210f995e9813 6204 web optional minigames_1.0.7-1_amd64.buildinfo

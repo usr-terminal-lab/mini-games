@@ -1,0 +1,37 @@
+Format: 1.8
+Date: Sun, 20 Dec 2026 13:12:00 +0800
+Source: minigames
+Binary: minigames
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.0.4-1
+Distribution: jammy
+Urgency: medium
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Changed-By: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Description:
+ minigames  - 13 offline single-file browser mini games
+Changes:
+ minigames (1.0.4-1) jammy; urgency=medium
+ .
+   * Initial packaging for Ubuntu (jammy).
+   * 13 games in one HTML file, bilingual UI, fully offline.
+   * Hicolor PNG icons, desktop entry, launcher and manual page.
+Checksums-Sha1:
+ 5d712fc319f5fc9f93357b7ec9bfb4050a05cec5 1002 minigames_1.0.4-1.dsc
+ 50f79533aa9a268676e6693bb8c0ea97994229ce 163690 minigames_1.0.4.orig.tar.gz
+ 3fd50353b844546e52bbecfff1344655707c8e03 63216 minigames_1.0.4-1.debian.tar.xz
+ 9b19dc09740a1902f8671e207f6f268e3bed5515 80378 minigames_1.0.4-1_all.deb
+ 0cbd01024abed8309e0955b73bcb2333ed125bbd 6207 minigames_1.0.4-1_amd64.buildinfo
+Checksums-Sha256:
+ 1c871d26ac790af25c46afc619106f2af86940de2d265b4d12682cdaf326739f 1002 minigames_1.0.4-1.dsc
+ 994fc6c396e0098e0105417e543d5c0028360760bd9c08de0654e410e3ee03db 163690 minigames_1.0.4.orig.tar.gz
+ ac3052939334832f1bec473e92cfeefcbda2b29d0a3af809c7bbc911822ef18e 63216 minigames_1.0.4-1.debian.tar.xz
+ 48fd6e192b0899d3734dea6f41e362e289447f2fecd6631e64427c3ae4acb2d3 80378 minigames_1.0.4-1_all.deb
+ 142b120ea45254794ec91a939bf7a2161989f923a1fde84a79179d38d343a928 6207 minigames_1.0.4-1_amd64.buildinfo
+Files:
+ af30c3c67949c6298897c81e93c6d128 1002 web optional minigames_1.0.4-1.dsc
+ c1691ebc41a5a4f7a6131f3c59623ad0 163690 web optional minigames_1.0.4.orig.tar.gz
+ 1078e301aac1c730ed3821e26b71a291 63216 web optional minigames_1.0.4-1.debian.tar.xz
+ e0c5de121c65d978fbd81d839e47ea77 80378 web optional minigames_1.0.4-1_all.deb
+ 67f97f5b45511c147310e0743a14342b 6207 web optional minigames_1.0.4-1_amd64.buildinfo

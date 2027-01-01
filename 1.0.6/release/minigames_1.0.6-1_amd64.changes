@@ -1,0 +1,41 @@
+Format: 1.8
+Date: Sun, 20 Dec 2026 13:30:00 +0800
+Source: minigames
+Binary: minigames
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.0.6-1
+Distribution: jammy
+Urgency: medium
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Changed-By: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Description:
+ minigames  - 13 offline single-file browser mini games
+Changes:
+ minigames (1.0.6-1) jammy; urgency=medium
+ .
+   * New upstream release 1.0.6.
+   * How-to-play text: every game now explains its rules. The 13 menu
+     cards each carry a one-line summary, and the four games that had no
+     description (Guess the Number, Rock Paper Scissors, Dice, Sliding
+     Puzzle) now show full rules inside the page, in both languages.
+   * The collection page now shows its version number (v1.0.6) next to
+     the title.
+Checksums-Sha1:
+ 84cdce6f551e163bb653eb77f4ce2bad2c0fe98d 999 minigames_1.0.6-1.dsc
+ f19120ef1a01b098f992f52a28de2c39553bc120 19255 minigames_1.0.6.orig.tar.gz
+ d710b3db552e6dd94aeb7865bafe01bf6f6b98d8 63424 minigames_1.0.6-1.debian.tar.xz
+ e8b9de0a8d4f8d6692c1d88f27b5c6e01dea315b 81868 minigames_1.0.6-1_all.deb
+ c3cb2f0a032e3e75c690a842a084d9f13bd97e3e 6204 minigames_1.0.6-1_amd64.buildinfo
+Checksums-Sha256:
+ a3f45cfb14cde9cf77e20537ed2a68c518e7694ba23f2d0b9521f9b17ab5fd59 999 minigames_1.0.6-1.dsc
+ ca82f2a6d02824260bcd2a58963d7619250974ce51dd029bd678baef548f30c9 19255 minigames_1.0.6.orig.tar.gz
+ 14f3e2e7cc37ab756b62a0e242f9d4f2d450f289e84168adc2463997c8571aed 63424 minigames_1.0.6-1.debian.tar.xz
+ e732bc898876f2da3eb8ad6c105b222a9711202b53eb248bfc3ea0ab45067593 81868 minigames_1.0.6-1_all.deb
+ bb8efedc2adf82c141039e9aa16b8da36ee6e8d890317bc93342c30849a7bcc9 6204 minigames_1.0.6-1_amd64.buildinfo
+Files:
+ 9894c6830a89bb6745bf278f666134f0 999 web optional minigames_1.0.6-1.dsc
+ af2528257b89ed8b46f0e0bd52973af1 19255 web optional minigames_1.0.6.orig.tar.gz
+ 2a7a2b4a29df2190b7cb94b650f75a99 63424 web optional minigames_1.0.6-1.debian.tar.xz
+ 4ca89533c7ab3364778cb822aec1300a 81868 web optional minigames_1.0.6-1_all.deb
+ e66d49b4b5178d3a22ab813264218b44 6204 web optional minigames_1.0.6-1_amd64.buildinfo

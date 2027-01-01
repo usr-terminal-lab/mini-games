@@ -1,0 +1,42 @@
+Format: 1.8
+Date: Sun, 20 Dec 2026 18:04:23 +0800
+Source: minigames-debug
+Binary: minigames-debug
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.0.4-1
+Distribution: jammy
+Urgency: medium
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Changed-By: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Description:
+ minigames-debug - 13 offline browser mini games, debug build
+Changes:
+ minigames-debug (1.0.4-1) jammy; urgency=medium
+ .
+   * Pre-release. The panel position is kept in a plain file the user can
+     edit: Android/data/com.usrterminal.minigames.debug/files/panel-pos.txt,
+     written through a JS bridge, with localStorage as the browser
+     fallback. The copy button reports that path.
+   * The capsule is clamped back into the viewport on load, rotate and
+     expand. Round-end is detected on result screens (Nice!, Play again,
+     再来一局). The event log no longer spams one line per countdown
+     second. Clipboard failures are reported honestly.
+Checksums-Sha1:
+ ed25168ca63bb0e212c3b4e2e58e946ea5f3dc37 1071 minigames-debug_1.0.4-1.dsc
+ 8468683845f3d29ab2ace74597e5fb25241408ec 23165 minigames-debug_1.0.4.orig.tar.gz
+ 356261896d6cc628e67a1fd1d4e34db56e2d5341 64328 minigames-debug_1.0.4-1.debian.tar.xz
+ 26d24851cfb13baf0b0783b9b891cd388ca7bb74 86510 minigames-debug_1.0.4-1_all.deb
+ 58a844ef26e52c8075f4d0c5d126ca8e89c2e6a4 6255 minigames-debug_1.0.4-1_amd64.buildinfo
+Checksums-Sha256:
+ 68c2b471cb1c6379a5d7a2f1f7781ccdbf0281fe148b30a18d3205fc8ff608ba 1071 minigames-debug_1.0.4-1.dsc
+ f313a284b345203da6081cb3e3eb802b6e92323ad7b3c112de12ecee03279b09 23165 minigames-debug_1.0.4.orig.tar.gz
+ 46908512f987b0f7456f1ff43c158498cc313d2abfd0e613477b54d095a95eba 64328 minigames-debug_1.0.4-1.debian.tar.xz
+ 8c8d67d8beee81e1f397ca8e406bff63d8298912c8e995252fa78dd06a25809b 86510 minigames-debug_1.0.4-1_all.deb
+ bf55a3c00eb59ff7ea79a9b3c650b256e963242b1def22b805fbd740939e17c0 6255 minigames-debug_1.0.4-1_amd64.buildinfo
+Files:
+ 2d9c982557629f62c7ccc9c4680358ca 1071 web optional minigames-debug_1.0.4-1.dsc
+ 5cd61ecb250ade18e3bd789b916c9933 23165 web optional minigames-debug_1.0.4.orig.tar.gz
+ b2ed4718812f5bd06b19e9cd5cf65fd7 64328 web optional minigames-debug_1.0.4-1.debian.tar.xz
+ 03bd50a1326572ff408247ba3224b272 86510 web optional minigames-debug_1.0.4-1_all.deb
+ 2ef429b12ef4042a9a00b5228cf2c8a6 6255 web optional minigames-debug_1.0.4-1_amd64.buildinfo

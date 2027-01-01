@@ -1,0 +1,38 @@
+Format: 1.8
+Date: Sun, 20 Dec 2026 13:15:00 +0800
+Source: minigames
+Binary: minigames
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.0.5-1
+Distribution: jammy
+Urgency: medium
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Changed-By: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Description:
+ minigames  - 13 offline single-file browser mini games
+Changes:
+ minigames (1.0.5-1) jammy; urgency=medium
+ .
+   * New upstream release 1.0.5.
+   * Mini Piano: the 7th note is now labelled "xi" instead of "si"
+     (both Chinese and English UI), matching the solfege names used
+     in Chinese music teaching.
+Checksums-Sha1:
+ 1fb11e8aed3bf091a3badcfad99b4056b0a8387a 1002 minigames_1.0.5-1.dsc
+ bbf669b10167f62091b9933c9e51531a75ad0f4c 163937 minigames_1.0.5.orig.tar.gz
+ c938e959103d4951039f7bcd4d83ac39a3c035ef 63240 minigames_1.0.5-1.debian.tar.xz
+ 01a8b8e669f5c237bb258f20b2d0490f74bbf798 80482 minigames_1.0.5-1_all.deb
+ 1abe54b79dd8c18f647932229ff37151c8f6458f 6207 minigames_1.0.5-1_amd64.buildinfo
+Checksums-Sha256:
+ 33adbb5ed9084592c2bbe071740be7908245a21d7cbffb57f9f9fad0e52c22e5 1002 minigames_1.0.5-1.dsc
+ 2a52943d21606b11815020a1e6afa0432cf9071ba1c4f9d6ccbfb30aec4b9c40 163937 minigames_1.0.5.orig.tar.gz
+ baef133edb873a347ab089e66987a1fb42b44912791acbe2b60458c06624b6f4 63240 minigames_1.0.5-1.debian.tar.xz
+ c6655907987e906145df2864b7d4ad4ce89962990a8c841847b753e5fff1b867 80482 minigames_1.0.5-1_all.deb
+ f3540fc9d978263e4651770ed6a7191d0ede357b95768abeb56de2514fd91a10 6207 minigames_1.0.5-1_amd64.buildinfo
+Files:
+ 55248a5df4ffc24f9fc57461231889de 1002 web optional minigames_1.0.5-1.dsc
+ 080fcdbe0d76cf9807e376fed9401a4f 163937 web optional minigames_1.0.5.orig.tar.gz
+ ccab10eeeca31bdcf0d8d762c53c3463 63240 web optional minigames_1.0.5-1.debian.tar.xz
+ 7be8f922d018dd5f886e5d0bcddac843 80482 web optional minigames_1.0.5-1_all.deb
+ 1d49b157f49515593982eac8856de0ae 6207 web optional minigames_1.0.5-1_amd64.buildinfo
