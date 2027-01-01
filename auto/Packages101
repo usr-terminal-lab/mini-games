@@ -1,0 +1,26 @@
+Package: minigames-auto
+Version: 1.0.1-1
+Architecture: all
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Installed-Size: 235
+Depends: sensible-utils | xdg-utils
+Recommends: google-chrome-stable
+Section: web
+Priority: optional
+Homepage: https://github.com/usr-terminal-lab/mini-games-auto
+Filename: ./minigames-auto_1.0.1-1_all.deb
+Size: 85564
+MD5sum: 0cc895dfd4ce012a38ee78c1667046fa
+SHA256: e788fb02ba14faea3d9230ecd3eb0c80b9298f0faf57d8261d1a246976323d1a
+13 offline mini games with a real autopilot
+ The same single-file collection of 13 lightweight browser mini games.
+ Version 1.0.1 turns AUTO into a real autopilot: it opens the games one
+ after another, plays Pong with a paddle that tracks the ball, whacks the
+ mole as soon as it pops with a visible hit burst, chases balloons, keeps
+ the breakout paddle under the ball, catches fruit, dodges asteroids,
+ solves the jigsaw, plays Tic-Tac-Toe with minimax, searches numbers
+ with binary search and taps the reaction pad on green. The arcade games
+ also get their missing dark theme. Bilingual English/Chinese interface,
+ works offline.
+ .
+ Launcher: minigames-auto.

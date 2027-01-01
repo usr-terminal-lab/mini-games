@@ -1,0 +1,35 @@
+Format: 1.8
+Date: Sun, 20 Dec 2026 19:40:00 +0800
+Source: minigames-auto
+Binary: minigames-auto
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.0.0-1
+Distribution: jammy
+Urgency: medium
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Changed-By: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Description:
+ minigames-auto - 13 offline mini games with an autopilot
+Changes:
+ minigames-auto (1.0.0-1) jammy; urgency=medium
+ .
+   * First release of Mini Games Auto, based on Mini Games 1.0.9.
+Checksums-Sha1:
+ 2b4a800024ce26f3abf500367804ded6c185b8a4 1059 minigames-auto_1.0.0-1.dsc
+ b15513af895f85f8670f58c2f30ac0f63ee1e6b3 21162 minigames-auto_1.0.0.orig.tar.gz
+ e0a3f5d3156de85b452d6eea76f043baa4bbd2c6 63200 minigames-auto_1.0.0-1.debian.tar.xz
+ 7aae5831412f984e474dc03e9cd3b5440b4b932e 83318 minigames-auto_1.0.0-1_all.deb
+ 468efa27c9e51bc9c0191b8fa5cef004b918b454 6247 minigames-auto_1.0.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 8be3d59e597d316f4611bc83d6efb86a5cd243f0819cce278341bbeee0adfa7c 1059 minigames-auto_1.0.0-1.dsc
+ b44c7aeae3c1515d7fde33b8c64a809ef861ed8ef6e14b646715ef3e21086556 21162 minigames-auto_1.0.0.orig.tar.gz
+ 906e9f10826b21d5e30dc791c536ea44ed8ae1782d2cb0482ed06f9c09a1d708 63200 minigames-auto_1.0.0-1.debian.tar.xz
+ 54a3065c701a48fce3404f1c7030ea872113a56b363888c84601474e385e9bab 83318 minigames-auto_1.0.0-1_all.deb
+ 2c208cdb195e7943bdb6282deacb33780dea0c8e4eb75af2761662878251adbb 6247 minigames-auto_1.0.0-1_amd64.buildinfo
+Files:
+ dfc6917736709509de11a5bf3b3c94fc 1059 web optional minigames-auto_1.0.0-1.dsc
+ 2704aee7b9557139a599f8fbe604e06e 21162 web optional minigames-auto_1.0.0.orig.tar.gz
+ 99c5a92c57aa85c0fc16c57e0c31b0bc 63200 web optional minigames-auto_1.0.0-1.debian.tar.xz
+ 9450d9a596c62458f584f0320963961c 83318 web optional minigames-auto_1.0.0-1_all.deb
+ 11be2953e8ec4ba293917d5de3d368a4 6247 web optional minigames-auto_1.0.0-1_amd64.buildinfo
