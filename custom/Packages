@@ -1,0 +1,24 @@
+Package: minigames-custom
+Version: 1.0.0-1
+Architecture: all
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Installed-Size: 216
+Depends: sensible-utils | xdg-utils
+Recommends: google-chrome-stable
+Section: web
+Priority: optional
+Homepage: https://github.com/usr-terminal-lab/mini-games-custom
+Filename: ./minigames-custom_1.0.0-1_all.deb
+Size: 84410
+MD5sum: e1c56f03431410758ba8a2d1475c2ffc
+SHA256: 9b3070b7b478a90a28778d7d48e84c73f264e6fd7d99fbac12297452de080d61
+Description: 13 offline mini games plus your own HTML games
+ The same single-file collection of 13 lightweight browser mini games,
+ with the 1.0.9 page base plus a custom game workshop. Write a name, paste
+ a complete HTML document, press Preview to play it right away, and Save
+ to keep it on the grid next to the built-in games. Custom games can be
+ edited, deleted, exported to JSON and imported back. Everything is stored
+ locally in the browser, nothing leaves the device. Bilingual
+ English/Chinese interface, works offline.
+ .
+ Launcher: minigames-custom.

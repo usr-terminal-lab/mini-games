@@ -1,0 +1,35 @@
+Format: 1.8
+Date: Sun, 20 Dec 2026 19:40:00 +0800
+Source: minigames-custom
+Binary: minigames-custom
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1.0.0-1
+Distribution: jammy
+Urgency: medium
+Maintainer: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Changed-By: usr-terminal-lab <usr-terminal-lab@users.noreply.github.com>
+Description:
+ minigames-custom - 13 offline mini games plus your own HTML games
+Changes:
+ minigames-custom (1.0.0-1) jammy; urgency=medium
+ .
+   * First release of Mini Games Custom, based on Mini Games 1.0.9.
+Checksums-Sha1:
+ 44d3284aa063988e50d35b0628c9f61c12923eb1 1083 minigames-custom_1.0.0-1.dsc
+ a745a27dd7f6e5471c02583f605d7154ca496534 22330 minigames-custom_1.0.0.orig.tar.gz
+ dd9e9173f86f268ea3bf309667edd694fc3bf92c 63216 minigames-custom_1.0.0-1.debian.tar.xz
+ b85290f0d65693aaa3a62b52e6e164c1aa9de6de 84410 minigames-custom_1.0.0-1_all.deb
+ dfe5831fc1603265d39a183f5ef80b67d3c71666 6263 minigames-custom_1.0.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 77b8745a4d440cabff7ddfdfa47710d4f759718071a593d2d119a5acb9a85880 1083 minigames-custom_1.0.0-1.dsc
+ 7ae8f3f0aea5d47170951b3f85cc823d18e9d982182ed21061537e93ec11fab7 22330 minigames-custom_1.0.0.orig.tar.gz
+ a6c43be8322afc6e7e2e0863952d800fcef24161c6976c96923a028f931ce084 63216 minigames-custom_1.0.0-1.debian.tar.xz
+ 9b3070b7b478a90a28778d7d48e84c73f264e6fd7d99fbac12297452de080d61 84410 minigames-custom_1.0.0-1_all.deb
+ 181ace4d31bbc6f2b517bc08ca6d99dee33f60d96ce5debe6743c09185d02482 6263 minigames-custom_1.0.0-1_amd64.buildinfo
+Files:
+ 3936a2c4b981d68eaaf8c7510573d808 1083 web optional minigames-custom_1.0.0-1.dsc
+ efa57a7dfabfddac4c6d137859900736 22330 web optional minigames-custom_1.0.0.orig.tar.gz
+ 23261222a85859888ead49e3b74285e1 63216 web optional minigames-custom_1.0.0-1.debian.tar.xz
+ e1c56f03431410758ba8a2d1475c2ffc 84410 web optional minigames-custom_1.0.0-1_all.deb
+ d63ff25ded1a31f782506f39ff5edaed 6263 web optional minigames-custom_1.0.0-1_amd64.buildinfo
