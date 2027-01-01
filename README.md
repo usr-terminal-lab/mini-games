@@ -18,6 +18,7 @@ This one repository holds the whole Mini Games family. The main edition lives at
 | `user/` | shared user system (background app) | 1.0.x |
 | `achievement-triggers/` | achievement trigger table | 1.0.0 |
 | `premium/` | free enhanced edition (planned) | – |
+| `preview/` | preview (pre-release) builds, one folder per preview version | – |
 
 Each folder keeps its own version number. Finished files are grouped by version: `<edition>/<version>/release/` holds the apk, deb and html of that version (for example `auto/1.0.5/release/`); the main edition's versions are `1.1.9/release/` and so on at the root.
 
