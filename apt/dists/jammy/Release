@@ -1,0 +1,23 @@
+Origin: Mini Games
+Label: Mini Games
+Suite: jammy
+Codename: jammy
+Date: Sat, 02 Jan 2027 04:14:35 UTC
+Architectures: all amd64
+Components: main
+Description: Mini Games APT archive - suite jammy (all historical builds)
+MD5Sum:
+ 397926c9dddc010a76785b81c666504b            46429 main/binary-all/Packages
+ 96c130818a855907ce6a2c80b1ff5a43             8149 main/binary-all/Packages.gz
+ 397926c9dddc010a76785b81c666504b            46429 main/binary-amd64/Packages
+ 96c130818a855907ce6a2c80b1ff5a43             8149 main/binary-amd64/Packages.gz
+SHA1:
+ d9d90db7fee21e5231e4941b031d236eba14720b            46429 main/binary-all/Packages
+ 1f6130d186ec5295f96c8b8a311fabae5ba008c0             8149 main/binary-all/Packages.gz
+ d9d90db7fee21e5231e4941b031d236eba14720b            46429 main/binary-amd64/Packages
+ 1f6130d186ec5295f96c8b8a311fabae5ba008c0             8149 main/binary-amd64/Packages.gz
+SHA256:
+ 8b60e21a75625a982870952697b513e45d54b910b1ae7c39cdd398c5180afab4            46429 main/binary-all/Packages
+ b2282a8c12383cf4192579527f596b9a14adad6d537fd2d80f7c0f21fd4bbdb2             8149 main/binary-all/Packages.gz
+ 8b60e21a75625a982870952697b513e45d54b910b1ae7c39cdd398c5180afab4            46429 main/binary-amd64/Packages
+ b2282a8c12383cf4192579527f596b9a14adad6d537fd2d80f7c0f21fd4bbdb2             8149 main/binary-amd64/Packages.gz
