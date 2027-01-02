@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Mini Games
+Label: Mini Games
+Suite: stable
+Codename: stable
+Date: Sat, 02 Jan 2027 03:50:35 UTC
+Architectures: all amd64 arm64 i386
+Components: main
+Description: Mini Games APT archive - all historical builds
+MD5Sum:
+ 397926c9dddc010a76785b81c666504b            46429 main/binary-all/Packages
+ 96c130818a855907ce6a2c80b1ff5a43             8149 main/binary-all/Packages.gz
+ 397926c9dddc010a76785b81c666504b            46429 main/binary-amd64/Packages
+ 96c130818a855907ce6a2c80b1ff5a43             8149 main/binary-amd64/Packages.gz
+ 397926c9dddc010a76785b81c666504b            46429 main/binary-arm64/Packages
+ 96c130818a855907ce6a2c80b1ff5a43             8149 main/binary-arm64/Packages.gz
+ 397926c9dddc010a76785b81c666504b            46429 main/binary-i386/Packages
+ 96c130818a855907ce6a2c80b1ff5a43             8149 main/binary-i386/Packages.gz
+SHA1:
+ d9d90db7fee21e5231e4941b031d236eba14720b            46429 main/binary-all/Packages
+ 1f6130d186ec5295f96c8b8a311fabae5ba008c0             8149 main/binary-all/Packages.gz
+ d9d90db7fee21e5231e4941b031d236eba14720b            46429 main/binary-amd64/Packages
+ 1f6130d186ec5295f96c8b8a311fabae5ba008c0             8149 main/binary-amd64/Packages.gz
+ d9d90db7fee21e5231e4941b031d236eba14720b            46429 main/binary-arm64/Packages
+ 1f6130d186ec5295f96c8b8a311fabae5ba008c0             8149 main/binary-arm64/Packages.gz
+ d9d90db7fee21e5231e4941b031d236eba14720b            46429 main/binary-i386/Packages
+ 1f6130d186ec5295f96c8b8a311fabae5ba008c0             8149 main/binary-i386/Packages.gz
+SHA256:
+ 8b60e21a75625a982870952697b513e45d54b910b1ae7c39cdd398c5180afab4            46429 main/binary-all/Packages
+ b2282a8c12383cf4192579527f596b9a14adad6d537fd2d80f7c0f21fd4bbdb2             8149 main/binary-all/Packages.gz
+ 8b60e21a75625a982870952697b513e45d54b910b1ae7c39cdd398c5180afab4            46429 main/binary-amd64/Packages
+ b2282a8c12383cf4192579527f596b9a14adad6d537fd2d80f7c0f21fd4bbdb2             8149 main/binary-amd64/Packages.gz
+ 8b60e21a75625a982870952697b513e45d54b910b1ae7c39cdd398c5180afab4            46429 main/binary-arm64/Packages
+ b2282a8c12383cf4192579527f596b9a14adad6d537fd2d80f7c0f21fd4bbdb2             8149 main/binary-arm64/Packages.gz
+ 8b60e21a75625a982870952697b513e45d54b910b1ae7c39cdd398c5180afab4            46429 main/binary-i386/Packages
+ b2282a8c12383cf4192579527f596b9a14adad6d537fd2d80f7c0f21fd4bbdb2             8149 main/binary-i386/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEE2D5wJTLZcHV/1YRGdb1DKy/k1wYFAms4dAsACgkQdb1DKy/k
+1wbv7AwAo0DkUjynIAUarVbdLldHMAFwm4ZyIJEXaCXnxczqdzAIF4u3QMokgIue
++AgpsrklfWTlV+NOaVtDhgcqOk3aBqH0H+6W78fFlaJburoKEQL33SyXFpCEvYLc
+XbkLQe0iWf/IigakO4vosJ69vsBN2mxIpV7vfj4p0BG3MYNkSE44S88EfK6f0ZLO
+YIkOUiXgqtbqqMPRHfbgnOOCxIctWga44fhHdk6AYkC0NzwvNHJ8phG1AdJz8GEd
+KRzdMvhWEaeKU4TQ2+u0lPxWtZJ+tOke3fYOZ/n11Lm37mfmkUhuZROVvNXwthcX
+XwSkdCHXaTEgbcq/IlO/cDdvS3+mWebQv6BYrHamwT/4nF3JOOIw1Yv5faHogxpA
+YvTftPksLxpBh7hGPDAq5d+6WEtibk+7x5p9g+JdXWL9Va+eS5CGykBGnyOCMVDX
+ckBUsGtE/CPUT/fMhUDlkGOmRvgmHCubIvAo3oqWQneWkN81AnhMmM4QHFk/bpIE
+ZP2fyvkb
+=0Ldd
+-----END PGP SIGNATURE-----
